@@ -1,0 +1,2 @@
+# Sales Data Quality & Performance Monitoring
+Analyzed 10,000+ sales transactions. Profiled data for inconsistencies and built a Power BI dashboard tracking revenue, product performance, and fulfillment exceptions.

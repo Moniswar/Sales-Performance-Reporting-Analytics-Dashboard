@@ -1,0 +1,2501 @@
+Transaction_ID,Region,Product_Category,Total_Sales,Fulfillment_Status
+TXN-93810,Asia Pacific,Apparel,836.14,Fulfilled
+TXN-24592,Latin America,Home,776.3,Fulfilled
+TXN-13278,North America,Electronics,594.85,Pending
+TXN-46048,Asia Pacific,Apparel,958.24,Fulfilled
+TXN-42098,Asia Pacific,Apparel,240.45,Pending
+TXN-39256,Latin America,Home,153.8,Fulfilled
+TXN-28289,North America,Electronics,861.26,Fulfilled
+TXN-23434,North America,Apparel,467.19,Pending
+TXN-98696,Asia Pacific,Sports,-99.99,Fulfilled
+TXN-81482,Europe,Sports,898.44,Fulfilled
+TXN-21395,Asia Pacific,Sports,109.33,Fulfilled
+TXN-87397,Asia Pacific,Electronics,889.29,Fulfilled
+TXN-65302,Asia Pacific,Apparel,475.9,Fulfilled
+TXN-14165,Asia Pacific,Sports,534.91,Fulfilled
+TXN-13905,Latin America,Electronics,645.26,Fulfilled
+TXN-22280,North America,Sports,930.06,Fulfilled
+TXN-38657,Latin America,Home,68.16,Fulfilled
+TXN-40495,Latin America,Apparel,503,Fulfilled
+TXN-76237,Latin America,Apparel,703.34,Fulfilled
+TXN-88907,Asia Pacific,Electronics,736.57,Pending
+TXN-13478,Europe,Electronics,707.91,Fulfilled
+TXN-83563,North America,Apparel,177.71,Fulfilled
+TXN-36062,Europe,Sports,334.43,Exception
+TXN-95181,Latin America,Sports,390.78,Fulfilled
+TXN-81426,Latin America,Home,814.22,Pending
+TXN-64987,Europe,Sports,314.82,Fulfilled
+TXN-38893,Europe,Electronics,250.17,Fulfilled
+TXN-68878,Europe,Electronics,959.58,Fulfilled
+TXN-87236,Latin America,Sports,58.42,Fulfilled
+TXN-46463,Latin America,Electronics,997.93,Fulfilled
+TXN-10851,North America,Apparel,692.98,Fulfilled
+TXN-30926,North America,Apparel,837.05,Fulfilled
+TXN-65392,Latin America,Sports,329.89,Fulfilled
+TXN-54597,Europe,Apparel,63.6,Fulfilled
+TXN-46421,Europe,Apparel,750.98,Fulfilled
+TXN-30379,North America,Home,842.44,Fulfilled
+TXN-38221,Latin America,Home,753.45,Fulfilled
+TXN-54118,North America,Apparel,185.71,Exception
+TXN-23396,North America,Sports,-99.99,Fulfilled
+TXN-22156,Asia Pacific,Home,780.48,Pending
+TXN-59797,Asia Pacific,Electronics,675.61,Fulfilled
+TXN-22676,Asia Pacific,Electronics,777.81,Fulfilled
+TXN-57052,Europe,Electronics,853.63,Fulfilled
+TXN-55082,Latin America,Sports,632.92,Fulfilled
+TXN-89131,Latin America,Apparel,134.17,Fulfilled
+TXN-44671,Latin America,Electronics,513.25,Fulfilled
+TXN-15695,Latin America,Sports,123.77,Fulfilled
+TXN-70217,Asia Pacific,Home,437.17,Fulfilled
+TXN-80284,Europe,Apparel,436.75,Fulfilled
+TXN-26361,Europe,Home,112.71,Fulfilled
+TXN-59615,Asia Pacific,Sports,381.38,Fulfilled
+TXN-20328,Europe,Electronics,155.45,Pending
+TXN-82357,Asia Pacific,Electronics,817.82,Fulfilled
+TXN-48427,Latin America,Sports,950.3,Fulfilled
+TXN-92397,Asia Pacific,Electronics,118.7,Fulfilled
+TXN-91070,Latin America,Apparel,957.36,Fulfilled
+TXN-57400,Latin America,Sports,546.45,Fulfilled
+TXN-85674,North America,Home,334.59,Fulfilled
+TXN-35203,Asia Pacific,Sports,123.02,Fulfilled
+TXN-19116,North America,Apparel,525.59,Fulfilled
+TXN-16006,Asia Pacific,Apparel,804.79,Pending
+TXN-96673,Asia Pacific,Sports,721.73,Pending
+TXN-39871,North America,Sports,97.71,Fulfilled
+TXN-47930,North America,Electronics,119.26,Fulfilled
+TXN-20458,Asia Pacific,Apparel,432.73,Fulfilled
+TXN-40512,Europe,Sports,330.53,Fulfilled
+TXN-23238,Latin America,Sports,270.77,Fulfilled
+TXN-59823,North America,Apparel,316.95,Fulfilled
+TXN-46434,Latin America,Sports,813.31,Pending
+TXN-69429,Europe,Electronics,932.77,Fulfilled
+TXN-93320,Europe,Apparel,434.85,Fulfilled
+TXN-57819,Europe,Electronics,910.81,Fulfilled
+TXN-31319,North America,Electronics,355.42,Fulfilled
+TXN-58520,Europe,Electronics,502.62,Fulfilled
+TXN-56566,North America,Electronics,264.73,Exception
+TXN-37460,Europe,Apparel,658.45,Fulfilled
+TXN-97841,Latin America,Electronics,980.03,Fulfilled
+TXN-44993,Latin America,Electronics,623.32,Fulfilled
+TXN-99593,Asia Pacific,Sports,389.92,Fulfilled
+TXN-94939,Latin America,Apparel,665.43,Fulfilled
+TXN-19358,Asia Pacific,Apparel,166.77,Fulfilled
+TXN-89840,Latin America,Home,894.23,Fulfilled
+TXN-93227,North America,Apparel,527.93,Pending
+TXN-32431,Latin America,Apparel,476.88,Fulfilled
+TXN-80010,Asia Pacific,Home,606.57,Fulfilled
+TXN-42087,Asia Pacific,Apparel,643.54,Fulfilled
+TXN-31417,Europe,Apparel,118.19,Fulfilled
+TXN-70589,North America,Apparel,698.49,Fulfilled
+TXN-59735,Latin America,Apparel,279.84,Fulfilled
+TXN-45382,Europe,Home,728.26,Fulfilled
+TXN-93886,Latin America,Apparel,831.41,Fulfilled
+TXN-83000,Latin America,Apparel,813.76,Fulfilled
+TXN-38785,Europe,Home,574.88,Pending
+TXN-99733,Europe,Sports,544.16,Fulfilled
+TXN-52504,Europe,Electronics,185.73,Fulfilled
+TXN-17331,Europe,Sports,786.58,Fulfilled
+TXN-40021,Europe,Home,307.84,Pending
+TXN-14207,Latin America,Electronics,521.86,Fulfilled
+TXN-51347,Europe,Home,320.06,Fulfilled
+TXN-62581,North America,Home,177.14,Fulfilled
+TXN-45093,Asia Pacific,Apparel,648.08,Fulfilled
+TXN-18675,Europe,Electronics,101.62,Fulfilled
+TXN-37653,Europe,Apparel,761.21,Fulfilled
+TXN-84341,Latin America,Electronics,351.71,Fulfilled
+TXN-51245,Europe,Home,50.13,Fulfilled
+TXN-37869,Europe,Home,535.57,Fulfilled
+TXN-95909,Europe,Sports,94.51,Fulfilled
+TXN-75435,Latin America,Electronics,312.36,Fulfilled
+TXN-61856,Europe,Apparel,721.63,Fulfilled
+TXN-94259,Asia Pacific,Sports,109.56,Exception
+TXN-70142,Latin America,Sports,847.37,Exception
+TXN-28726,Asia Pacific,Sports,53.63,Pending
+TXN-44718,Latin America,Apparel,284.48,Fulfilled
+TXN-28301,Europe,Sports,753.86,Fulfilled
+TXN-42325,Asia Pacific,Apparel,350.46,Fulfilled
+TXN-83579,Latin America,Sports,146.8,Fulfilled
+TXN-80644,North America,Apparel,392.22,Fulfilled
+TXN-44438,Europe,Home,306.87,Fulfilled
+TXN-86622,Latin America,Home,850.58,Fulfilled
+TXN-66155,North America,Home,347.68,Fulfilled
+TXN-86484,Latin America,Home,799.49,Fulfilled
+TXN-62350,North America,Home,897.28,Pending
+TXN-57447,Europe,Sports,462.13,Fulfilled
+TXN-38746,Asia Pacific,Sports,914.45,Fulfilled
+TXN-28131,North America,Sports,408.45,Pending
+TXN-76784,Latin America,Apparel,965.87,Fulfilled
+TXN-74686,Europe,Apparel,134.83,Fulfilled
+TXN-21915,North America,Apparel,702.67,Fulfilled
+TXN-16175,Latin America,Apparel,519.12,Fulfilled
+TXN-24371,Latin America,Home,418.27,Pending
+TXN-30033,Latin America,Home,651.08,Fulfilled
+TXN-92240,North America,Home,718.66,Fulfilled
+TXN-30969,North America,Electronics,54.15,Fulfilled
+TXN-99192,North America,Sports,208.61,Fulfilled
+TXN-65333,Asia Pacific,Apparel,727.39,Exception
+TXN-88172,North America,Apparel,683.07,Fulfilled
+TXN-18326,North America,Home,967.75,Fulfilled
+TXN-60432,North America,Apparel,772.99,Fulfilled
+TXN-60019,Asia Pacific,Apparel,953.23,Fulfilled
+TXN-88104,North America,Sports,717.41,Pending
+TXN-71348,Latin America,Home,333.15,Fulfilled
+TXN-79352,North America,Sports,150.1,Fulfilled
+TXN-42953,Latin America,Electronics,792.73,Fulfilled
+TXN-82512,Latin America,Electronics,661.94,Fulfilled
+TXN-11504,Latin America,Electronics,95.78,Fulfilled
+TXN-99166,Asia Pacific,Home,392.05,Pending
+TXN-25014,Asia Pacific,Apparel,958.96,Fulfilled
+TXN-99353,Asia Pacific,Home,525.38,Pending
+TXN-80381,North America,Home,461.09,Fulfilled
+TXN-44973,Latin America,Apparel,484.81,Fulfilled
+TXN-94012,Asia Pacific,Sports,248.44,Fulfilled
+TXN-54587,Asia Pacific,Electronics,400.27,Fulfilled
+TXN-24621,North America,Sports,401.32,Pending
+TXN-48469,Asia Pacific,Electronics,99.74,Fulfilled
+TXN-66985,North America,Home,779.19,Fulfilled
+TXN-30730,Europe,Electronics,445.68,Fulfilled
+TXN-69470,Asia Pacific,Home,831.07,Fulfilled
+TXN-10425,Europe,Sports,857.83,Fulfilled
+TXN-44522,North America,Home,251.39,Fulfilled
+TXN-75612,Latin America,Sports,674.49,Fulfilled
+TXN-33416,Asia Pacific,Apparel,498.67,Fulfilled
+TXN-76542,North America,Apparel,886.15,Fulfilled
+TXN-23947,Latin America,Apparel,254.95,Fulfilled
+TXN-91959,Latin America,Home,-99.99,Fulfilled
+TXN-49117,Europe,Apparel,627.36,Fulfilled
+TXN-93748,North America,Electronics,330.54,Exception
+TXN-76540,Latin America,Sports,179.77,Fulfilled
+TXN-89818,Asia Pacific,Sports,669.06,Fulfilled
+TXN-36071,Asia Pacific,Electronics,751.67,Fulfilled
+TXN-30032,Europe,Home,349.85,Fulfilled
+TXN-59009,Latin America,Home,662.59,Fulfilled
+TXN-31174,North America,Sports,425.37,Fulfilled
+TXN-80697,Asia Pacific,Apparel,727.55,Fulfilled
+TXN-79514,Latin America,Home,239.25,Fulfilled
+TXN-10074,Latin America,Home,895.7,Fulfilled
+TXN-88504,Europe,Electronics,323.04,Pending
+TXN-52487,Asia Pacific,Electronics,-99.99,Pending
+TXN-74042,Asia Pacific,Apparel,105.19,Fulfilled
+TXN-12552,North America,Home,155.94,Fulfilled
+TXN-24662,Asia Pacific,Home,540.07,Pending
+TXN-57576,North America,Electronics,304.21,Fulfilled
+TXN-50306,Asia Pacific,Home,843.71,Pending
+TXN-41385,Europe,Sports,63.96,Fulfilled
+TXN-17592,Asia Pacific,Electronics,410.14,Pending
+TXN-41571,North America,Apparel,370.48,Fulfilled
+TXN-84364,North America,Electronics,68.36,Pending
+TXN-20322,Europe,Home,168.15,Fulfilled
+TXN-21226,Asia Pacific,Apparel,442.96,Fulfilled
+TXN-73699,Asia Pacific,Electronics,518.22,Pending
+TXN-19071,Europe,Sports,434.08,Fulfilled
+TXN-79822,Asia Pacific,Sports,554.39,Fulfilled
+TXN-26483,Asia Pacific,Electronics,615.38,Fulfilled
+TXN-26828,North America,Sports,59.43,Fulfilled
+TXN-96474,Asia Pacific,Sports,490.89,Pending
+TXN-72296,Asia Pacific,Sports,965.32,Fulfilled
+TXN-82063,Europe,Apparel,543.08,Fulfilled
+TXN-31643,Europe,Sports,693.67,Fulfilled
+TXN-44741,Latin America,Sports,346.27,Fulfilled
+TXN-79163,North America,Sports,785.29,Fulfilled
+TXN-89507,Asia Pacific,Apparel,784.28,Fulfilled
+TXN-65461,Asia Pacific,Electronics,545.23,Fulfilled
+TXN-37760,Latin America,Home,977.21,Exception
+TXN-80686,Asia Pacific,Sports,169.27,Fulfilled
+TXN-36365,North America,Electronics,66.1,Fulfilled
+TXN-50857,Latin America,Sports,781.65,Exception
+TXN-62296,North America,Apparel,816.8,Fulfilled
+TXN-98039,Latin America,Electronics,164.2,Pending
+TXN-95180,Latin America,Apparel,302.3,Fulfilled
+TXN-58944,Europe,Sports,66.67,Pending
+TXN-67422,North America,Sports,328.64,Fulfilled
+TXN-77839,Asia Pacific,Apparel,784.48,Pending
+TXN-69177,Asia Pacific,Home,542.06,Fulfilled
+TXN-25860,North America,Apparel,380.69,Fulfilled
+TXN-42493,Asia Pacific,Sports,403.15,Fulfilled
+TXN-39451,Asia Pacific,Apparel,51.29,Fulfilled
+TXN-18392,North America,Home,334.81,Fulfilled
+TXN-54313,Latin America,Apparel,664.14,Fulfilled
+TXN-12757,North America,Home,975.48,Fulfilled
+TXN-87110,Latin America,Home,854.71,Fulfilled
+TXN-82603,Asia Pacific,Apparel,72.42,Fulfilled
+TXN-40161,Asia Pacific,Apparel,903.63,Fulfilled
+TXN-87128,Asia Pacific,Electronics,794.04,Fulfilled
+TXN-38864,Europe,Sports,791.36,Fulfilled
+TXN-10942,Latin America,Home,485.1,Fulfilled
+TXN-19305,Europe,Electronics,428.11,Fulfilled
+TXN-92719,Europe,Apparel,337.77,Fulfilled
+TXN-17716,North America,Sports,112.41,Fulfilled
+TXN-40007,Europe,Electronics,266.82,Pending
+TXN-18834,North America,Home,284.27,Fulfilled
+TXN-14117,North America,Electronics,-99.99,Fulfilled
+TXN-53309,Europe,Home,760.07,Fulfilled
+TXN-19287,Latin America,Apparel,500.12,Fulfilled
+TXN-77391,Latin America,Sports,104.95,Fulfilled
+TXN-41195,Latin America,Sports,959.9,Fulfilled
+TXN-46500,Latin America,Sports,945.59,Fulfilled
+TXN-97684,Latin America,Apparel,795.93,Fulfilled
+TXN-73624,Europe,Home,991.76,Fulfilled
+TXN-38080,Europe,Apparel,567.26,Fulfilled
+TXN-80678,Asia Pacific,Sports,964.63,Fulfilled
+TXN-27342,Latin America,Apparel,121.82,Fulfilled
+TXN-84847,Europe,Apparel,397.4,Exception
+TXN-85525,Asia Pacific,Apparel,264.11,Fulfilled
+TXN-71953,Latin America,Home,236.04,Fulfilled
+TXN-41850,North America,Electronics,183.76,Pending
+TXN-71993,Asia Pacific,Electronics,641.29,Fulfilled
+TXN-63354,Europe,Apparel,792.26,Fulfilled
+TXN-34957,North America,Electronics,599.38,Fulfilled
+TXN-22363,North America,Electronics,189.61,Pending
+TXN-22704,North America,Apparel,820.57,Fulfilled
+TXN-96374,Asia Pacific,Apparel,654.16,Fulfilled
+TXN-66498,Europe,Sports,418.76,Fulfilled
+TXN-56438,North America,Electronics,690.42,Exception
+TXN-65519,Latin America,Home,296.91,Fulfilled
+TXN-63883,North America,Apparel,377.93,Fulfilled
+TXN-71213,North America,Sports,921.61,Pending
+TXN-17100,Asia Pacific,Home,325.98,Fulfilled
+TXN-98259,Asia Pacific,Electronics,496.49,Fulfilled
+TXN-95649,Europe,Sports,895.63,Fulfilled
+TXN-94696,Latin America,Apparel,722.34,Fulfilled
+TXN-22899,Asia Pacific,Home,109.09,Pending
+TXN-17944,North America,Apparel,189.94,Fulfilled
+TXN-62772,Europe,Electronics,-99.99,Pending
+TXN-54473,North America,Home,649.38,Fulfilled
+TXN-24322,North America,Electronics,475.29,Fulfilled
+TXN-42591,Asia Pacific,Electronics,177.56,Exception
+TXN-35112,Europe,Sports,960.04,Fulfilled
+TXN-34931,Latin America,Apparel,553.18,Fulfilled
+TXN-80292,Latin America,Home,279.8,Fulfilled
+TXN-68800,Asia Pacific,Electronics,525.57,Pending
+TXN-28373,Asia Pacific,Electronics,695.64,Fulfilled
+TXN-65296,Europe,Home,122.43,Fulfilled
+TXN-34050,Latin America,Electronics,310.97,Fulfilled
+TXN-46509,Latin America,Sports,816.62,Fulfilled
+TXN-70637,Latin America,Sports,486.68,Fulfilled
+TXN-42742,North America,Sports,569.25,Fulfilled
+TXN-19880,Latin America,Sports,461.18,Fulfilled
+TXN-68082,North America,Electronics,91.7,Fulfilled
+TXN-82132,Europe,Home,207.46,Fulfilled
+TXN-22833,North America,Home,473.26,Pending
+TXN-16630,Europe,Home,248.73,Fulfilled
+TXN-95477,Latin America,Home,97.48,Exception
+TXN-80855,Latin America,Apparel,851.47,Fulfilled
+TXN-11934,Europe,Home,982.13,Fulfilled
+TXN-22224,Asia Pacific,Apparel,803.49,Pending
+TXN-40982,Europe,Apparel,861.1,Fulfilled
+TXN-31798,Asia Pacific,Sports,279.88,Fulfilled
+TXN-63269,North America,Apparel,962.6,Exception
+TXN-73653,North America,Electronics,237.08,Fulfilled
+TXN-73092,North America,Apparel,953.86,Fulfilled
+TXN-38016,Latin America,Sports,995.08,Fulfilled
+TXN-62565,North America,Apparel,-99.99,Fulfilled
+TXN-17685,Asia Pacific,Electronics,982.09,Fulfilled
+TXN-31579,North America,Electronics,591.06,Fulfilled
+TXN-59672,Europe,Electronics,296.56,Fulfilled
+TXN-10282,Europe,Sports,465.15,Fulfilled
+TXN-61173,Latin America,Sports,613.88,Fulfilled
+TXN-44760,Europe,Home,119.43,Fulfilled
+TXN-69638,Asia Pacific,Sports,641.23,Fulfilled
+TXN-47388,North America,Electronics,982.12,Fulfilled
+TXN-65444,Latin America,Electronics,230.6,Fulfilled
+TXN-82845,North America,Sports,802.97,Fulfilled
+TXN-96752,North America,Apparel,912.5,Fulfilled
+TXN-73788,Asia Pacific,Sports,946.52,Fulfilled
+TXN-30289,Europe,Sports,962.13,Pending
+TXN-34890,Europe,Electronics,545.39,Fulfilled
+TXN-48890,North America,Home,978.44,Fulfilled
+TXN-38534,Latin America,Electronics,769.44,Fulfilled
+TXN-17665,Europe,Home,203.59,Fulfilled
+TXN-85914,Latin America,Electronics,503.06,Pending
+TXN-81066,Europe,Sports,732.41,Pending
+TXN-17989,Latin America,Electronics,284.97,Fulfilled
+TXN-51104,Asia Pacific,Electronics,658.58,Fulfilled
+TXN-17492,Latin America,Electronics,683.27,Pending
+TXN-16572,Asia Pacific,Sports,204.56,Exception
+TXN-86569,Asia Pacific,Sports,586.83,Fulfilled
+TXN-72493,Latin America,Sports,783.05,Fulfilled
+TXN-75909,Asia Pacific,Sports,523.95,Fulfilled
+TXN-79615,North America,Home,61.5,Exception
+TXN-30635,Asia Pacific,Home,58.59,Fulfilled
+TXN-17455,Europe,Apparel,389.18,Fulfilled
+TXN-76562,Latin America,Sports,929.88,Fulfilled
+TXN-20500,North America,Home,267.24,Fulfilled
+TXN-34356,Latin America,Electronics,652.65,Fulfilled
+TXN-18981,Europe,Sports,260.97,Exception
+TXN-87992,Europe,Apparel,355.59,Fulfilled
+TXN-18907,Europe,Apparel,855.64,Fulfilled
+TXN-98501,Asia Pacific,Apparel,742.42,Fulfilled
+TXN-40828,Asia Pacific,Electronics,140.63,Fulfilled
+TXN-62923,Latin America,Home,457.27,Fulfilled
+TXN-25713,Latin America,Electronics,77.71,Fulfilled
+TXN-84668,North America,Sports,506.85,Fulfilled
+TXN-42271,North America,Apparel,679.31,Fulfilled
+TXN-85880,Latin America,Electronics,162.58,Fulfilled
+TXN-87924,Asia Pacific,Electronics,324.44,Fulfilled
+TXN-15209,Europe,Home,427.94,Exception
+TXN-91183,Latin America,Home,923.55,Pending
+TXN-20745,North America,Apparel,993.59,Fulfilled
+TXN-64948,Asia Pacific,Electronics,92.67,Fulfilled
+TXN-96163,Latin America,Electronics,772.96,Pending
+TXN-86503,Latin America,Home,403.14,Fulfilled
+TXN-84085,Asia Pacific,Electronics,422.84,Pending
+TXN-78522,Latin America,Electronics,766.55,Pending
+TXN-51467,Asia Pacific,Electronics,922.51,Fulfilled
+TXN-44179,Europe,Home,953.38,Fulfilled
+TXN-36772,Asia Pacific,Apparel,598.27,Exception
+TXN-97782,Asia Pacific,Sports,-99.99,Fulfilled
+TXN-51180,Asia Pacific,Apparel,798.17,Fulfilled
+TXN-41285,Latin America,Sports,288.45,Fulfilled
+TXN-44814,Latin America,Electronics,585.87,Fulfilled
+TXN-61876,Asia Pacific,Apparel,390.65,Fulfilled
+TXN-27154,Latin America,Sports,673.8,Fulfilled
+TXN-98039,North America,Home,278.38,Exception
+TXN-94607,North America,Home,232.01,Fulfilled
+TXN-49321,Latin America,Apparel,922.33,Fulfilled
+TXN-69929,Latin America,Apparel,146.71,Fulfilled
+TXN-51441,Asia Pacific,Electronics,530.66,Fulfilled
+TXN-19508,Europe,Apparel,259.81,Fulfilled
+TXN-11220,Latin America,Electronics,86.98,Exception
+TXN-70068,North America,Electronics,84.22,Pending
+TXN-91416,Asia Pacific,Home,216.46,Fulfilled
+TXN-83792,Latin America,Home,-99.99,Fulfilled
+TXN-23104,North America,Sports,318.35,Fulfilled
+TXN-19602,North America,Home,952.94,Fulfilled
+TXN-80468,Europe,Home,602.54,Fulfilled
+TXN-37938,Asia Pacific,Apparel,464.78,Fulfilled
+TXN-76307,Asia Pacific,Home,601.08,Exception
+TXN-44760,Europe,Sports,540.86,Fulfilled
+TXN-27361,Europe,Apparel,770.84,Fulfilled
+TXN-55745,Asia Pacific,Sports,318.37,Fulfilled
+TXN-19016,Asia Pacific,Home,385.4,Fulfilled
+TXN-42018,Latin America,Sports,899.39,Fulfilled
+TXN-58434,Latin America,Apparel,949.13,Fulfilled
+TXN-47353,Europe,Electronics,897.93,Fulfilled
+TXN-30676,Latin America,Sports,448.48,Fulfilled
+TXN-67433,North America,Sports,791.35,Fulfilled
+TXN-81200,Latin America,Apparel,502.52,Fulfilled
+TXN-49651,Latin America,Apparel,522.66,Fulfilled
+TXN-90173,North America,Sports,244.45,Fulfilled
+TXN-95717,Europe,Home,611.57,Pending
+TXN-79329,North America,Sports,226.83,Fulfilled
+TXN-11025,Latin America,Apparel,364.99,Fulfilled
+TXN-97538,Europe,Electronics,862.28,Fulfilled
+TXN-82692,Latin America,Electronics,246.72,Fulfilled
+TXN-49240,North America,Home,117.6,Fulfilled
+TXN-96951,North America,Sports,115.56,Fulfilled
+TXN-23577,Latin America,Electronics,943.75,Fulfilled
+TXN-27601,Asia Pacific,Sports,531.57,Fulfilled
+TXN-44664,Asia Pacific,Apparel,438.94,Exception
+TXN-25129,North America,Electronics,820.33,Fulfilled
+TXN-24029,North America,Home,844.03,Pending
+TXN-82512,Asia Pacific,Apparel,365.58,Fulfilled
+TXN-30374,Asia Pacific,Home,708.94,Fulfilled
+TXN-45697,Latin America,Apparel,782.57,Pending
+TXN-46930,Latin America,Electronics,671.92,Fulfilled
+TXN-89276,Asia Pacific,Home,194.02,Fulfilled
+TXN-37607,Latin America,Home,882.09,Fulfilled
+TXN-54942,Latin America,Apparel,562.14,Fulfilled
+TXN-36685,Europe,Home,318.35,Fulfilled
+TXN-93130,Latin America,Apparel,453.97,Fulfilled
+TXN-44600,North America,Apparel,-99.99,Pending
+TXN-76244,Latin America,Apparel,171.47,Fulfilled
+TXN-74032,Latin America,Apparel,777.27,Exception
+TXN-42914,Asia Pacific,Electronics,50.01,Exception
+TXN-16658,North America,Apparel,445.74,Fulfilled
+TXN-22097,Latin America,Sports,546.38,Fulfilled
+TXN-93136,Latin America,Home,-99.99,Pending
+TXN-65518,Europe,Sports,974.42,Exception
+TXN-46265,Latin America,Electronics,264.82,Fulfilled
+TXN-15778,Latin America,Sports,338.99,Fulfilled
+TXN-10464,Europe,Home,338.75,Fulfilled
+TXN-53719,Asia Pacific,Sports,268.9,Fulfilled
+TXN-27146,Latin America,Electronics,51.4,Fulfilled
+TXN-93507,Europe,Apparel,742.88,Fulfilled
+TXN-44335,North America,Sports,968.5,Fulfilled
+TXN-31178,Asia Pacific,Electronics,263.08,Fulfilled
+TXN-67912,North America,Electronics,679.89,Fulfilled
+TXN-82309,North America,Home,754.8,Fulfilled
+TXN-66057,Europe,Home,856,Fulfilled
+TXN-83519,Latin America,Sports,451.5,Fulfilled
+TXN-11267,Europe,Apparel,337.78,Fulfilled
+TXN-24663,Europe,Electronics,359.03,Fulfilled
+TXN-19862,Europe,Sports,726.99,Fulfilled
+TXN-29536,Europe,Electronics,825.94,Exception
+TXN-81511,Asia Pacific,Electronics,222.53,Fulfilled
+TXN-14722,Latin America,Apparel,402.39,Fulfilled
+TXN-58393,North America,Apparel,906.84,Fulfilled
+TXN-86350,North America,Sports,816.36,Exception
+TXN-82420,Latin America,Apparel,985.62,Fulfilled
+TXN-29410,North America,Apparel,766.54,Fulfilled
+TXN-66333,Latin America,Sports,423.54,Fulfilled
+TXN-26704,North America,Apparel,611.11,Fulfilled
+TXN-15482,Europe,Home,677.96,Fulfilled
+TXN-50404,North America,Electronics,124.53,Fulfilled
+TXN-57795,Latin America,Electronics,567.27,Fulfilled
+TXN-15229,Latin America,Electronics,723.85,Fulfilled
+TXN-56898,Latin America,Electronics,208.96,Fulfilled
+TXN-37535,Latin America,Sports,791.6,Fulfilled
+TXN-99399,Latin America,Electronics,604.58,Pending
+TXN-42706,Asia Pacific,Electronics,954.61,Fulfilled
+TXN-97416,Asia Pacific,Electronics,90.3,Pending
+TXN-23473,North America,Electronics,302.06,Fulfilled
+TXN-56357,Latin America,Home,-99.99,Fulfilled
+TXN-83385,North America,Electronics,331.73,Fulfilled
+TXN-63264,Latin America,Home,728.7,Exception
+TXN-91351,Latin America,Sports,771.06,Fulfilled
+TXN-30257,Asia Pacific,Apparel,147.39,Fulfilled
+TXN-41029,Asia Pacific,Electronics,538.16,Fulfilled
+TXN-31299,Europe,Apparel,533.45,Fulfilled
+TXN-33206,Asia Pacific,Apparel,400.82,Fulfilled
+TXN-64040,Europe,Sports,936.28,Fulfilled
+TXN-13248,Europe,Apparel,836.13,Fulfilled
+TXN-33509,Europe,Home,712.35,Fulfilled
+TXN-53540,Europe,Apparel,728.61,Fulfilled
+TXN-63964,Europe,Apparel,488.63,Fulfilled
+TXN-97806,North America,Apparel,924.94,Fulfilled
+TXN-42527,Asia Pacific,Electronics,709.87,Fulfilled
+TXN-44970,Europe,Electronics,742.53,Fulfilled
+TXN-30866,Latin America,Home,868.61,Fulfilled
+TXN-24168,Asia Pacific,Home,310.37,Exception
+TXN-60140,Asia Pacific,Electronics,816.72,Exception
+TXN-15075,Europe,Home,235.48,Pending
+TXN-71694,North America,Electronics,378.07,Fulfilled
+TXN-39154,Europe,Sports,368.83,Fulfilled
+TXN-36158,North America,Apparel,979.6,Fulfilled
+TXN-70332,Latin America,Apparel,863.71,Fulfilled
+TXN-55830,Asia Pacific,Home,716.11,Fulfilled
+TXN-50001,Latin America,Electronics,740.7,Fulfilled
+TXN-39831,North America,Electronics,583.97,Pending
+TXN-39219,North America,Home,949.74,Pending
+TXN-13101,Latin America,Electronics,521.45,Fulfilled
+TXN-96511,North America,Sports,411.49,Fulfilled
+TXN-35313,Latin America,Apparel,204.88,Fulfilled
+TXN-62227,Asia Pacific,Home,796.9,Fulfilled
+TXN-53025,Latin America,Home,747.72,Fulfilled
+TXN-46517,Asia Pacific,Electronics,415.14,Fulfilled
+TXN-19099,Latin America,Home,73.93,Fulfilled
+TXN-46585,North America,Sports,847.05,Fulfilled
+TXN-56025,Latin America,Electronics,60.85,Fulfilled
+TXN-94080,North America,Electronics,718.51,Fulfilled
+TXN-76768,Latin America,Electronics,971.74,Fulfilled
+TXN-62386,Latin America,Electronics,465.78,Pending
+TXN-99065,Europe,Sports,273.22,Fulfilled
+TXN-80282,North America,Electronics,719.63,Fulfilled
+TXN-53404,Europe,Home,826.27,Fulfilled
+TXN-13617,North America,Sports,569.11,Fulfilled
+TXN-25118,Europe,Apparel,968.68,Exception
+TXN-44237,Asia Pacific,Apparel,99.09,Fulfilled
+TXN-33405,Latin America,Home,529.56,Fulfilled
+TXN-86099,North America,Home,732.53,Fulfilled
+TXN-44795,North America,Sports,869.51,Pending
+TXN-15014,Latin America,Apparel,220.29,Fulfilled
+TXN-24208,North America,Apparel,810,Fulfilled
+TXN-88193,North America,Apparel,575.07,Fulfilled
+TXN-66959,Europe,Apparel,426.73,Fulfilled
+TXN-55309,North America,Apparel,175.13,Fulfilled
+TXN-51114,Asia Pacific,Electronics,872.03,Fulfilled
+TXN-67199,Asia Pacific,Home,199.41,Fulfilled
+TXN-89457,Latin America,Electronics,344.3,Pending
+TXN-77033,North America,Apparel,325.54,Fulfilled
+TXN-25157,Latin America,Sports,877.84,Fulfilled
+TXN-60488,Asia Pacific,Sports,689.07,Fulfilled
+TXN-85574,North America,Apparel,806.85,Fulfilled
+TXN-34914,North America,Apparel,287.94,Fulfilled
+TXN-43386,Latin America,Sports,643.63,Fulfilled
+TXN-15817,Asia Pacific,Electronics,593.16,Fulfilled
+TXN-67154,North America,Electronics,841.19,Fulfilled
+TXN-10221,Latin America,Apparel,910.78,Fulfilled
+TXN-78146,Asia Pacific,Electronics,61.55,Fulfilled
+TXN-80575,Latin America,Sports,690.32,Fulfilled
+TXN-97900,Europe,Electronics,99.24,Fulfilled
+TXN-35825,North America,Apparel,571.42,Fulfilled
+TXN-57739,Europe,Sports,323.25,Pending
+TXN-66531,Asia Pacific,Electronics,341.44,Pending
+TXN-19171,Europe,Home,385.31,Fulfilled
+TXN-97062,Europe,Sports,640.23,Fulfilled
+TXN-53279,Asia Pacific,Sports,367.35,Fulfilled
+TXN-91678,Latin America,Home,746.06,Pending
+TXN-51145,Europe,Home,434.3,Fulfilled
+TXN-96951,Latin America,Sports,114.94,Fulfilled
+TXN-26334,Europe,Home,794.57,Fulfilled
+TXN-49363,Latin America,Apparel,321.47,Pending
+TXN-76469,Asia Pacific,Apparel,461.13,Fulfilled
+TXN-50538,Europe,Apparel,701.17,Fulfilled
+TXN-97410,Asia Pacific,Sports,365.83,Fulfilled
+TXN-63528,Europe,Home,103.76,Fulfilled
+TXN-52753,Asia Pacific,Home,405.22,Fulfilled
+TXN-62743,Asia Pacific,Electronics,947.23,Fulfilled
+TXN-48752,Europe,Electronics,659.65,Fulfilled
+TXN-82667,Europe,Home,687.91,Fulfilled
+TXN-26683,Europe,Home,650.67,Fulfilled
+TXN-35144,North America,Home,239.04,Fulfilled
+TXN-65108,Latin America,Sports,447.42,Fulfilled
+TXN-97153,North America,Home,763.39,Fulfilled
+TXN-59695,North America,Electronics,146.3,Fulfilled
+TXN-98777,Asia Pacific,Sports,313.96,Fulfilled
+TXN-32810,Europe,Home,312.5,Fulfilled
+TXN-90676,Latin America,Electronics,460.42,Fulfilled
+TXN-84593,Asia Pacific,Sports,981.35,Pending
+TXN-49446,North America,Home,114.13,Fulfilled
+TXN-63225,Europe,Home,542.77,Fulfilled
+TXN-81819,Asia Pacific,Home,220.4,Fulfilled
+TXN-10053,Europe,Sports,972.14,Fulfilled
+TXN-49829,Asia Pacific,Electronics,157.64,Pending
+TXN-47606,Europe,Electronics,433.42,Pending
+TXN-37549,North America,Apparel,750.99,Fulfilled
+TXN-66346,Latin America,Home,719.33,Fulfilled
+TXN-86019,North America,Apparel,451.59,Fulfilled
+TXN-89516,Latin America,Apparel,379.2,Fulfilled
+TXN-95813,Europe,Electronics,427.73,Fulfilled
+TXN-52237,Asia Pacific,Sports,301.06,Fulfilled
+TXN-70946,North America,Sports,245.07,Fulfilled
+TXN-67905,Latin America,Electronics,508.89,Fulfilled
+TXN-67954,North America,Sports,305.11,Pending
+TXN-98555,Latin America,Apparel,323.09,Fulfilled
+TXN-38010,North America,Home,673.92,Pending
+TXN-77000,Latin America,Electronics,970.11,Fulfilled
+TXN-72021,Latin America,Home,623.46,Fulfilled
+TXN-32241,Europe,Sports,123.13,Fulfilled
+TXN-96356,Latin America,Home,121.8,Fulfilled
+TXN-21114,Europe,Sports,953.85,Fulfilled
+TXN-47196,Latin America,Sports,332.43,Fulfilled
+TXN-77561,Asia Pacific,Apparel,137.46,Exception
+TXN-97012,Asia Pacific,Sports,619.09,Fulfilled
+TXN-92960,Asia Pacific,Apparel,642.47,Fulfilled
+TXN-91167,Latin America,Apparel,666.08,Pending
+TXN-53933,Europe,Apparel,304.03,Fulfilled
+TXN-22240,Europe,Electronics,64.36,Fulfilled
+TXN-40784,Latin America,Electronics,966.76,Fulfilled
+TXN-98184,Asia Pacific,Sports,288.35,Pending
+TXN-50687,Asia Pacific,Apparel,692.22,Exception
+TXN-39444,Europe,Electronics,721.3,Exception
+TXN-36100,Asia Pacific,Apparel,629.51,Fulfilled
+TXN-29313,North America,Home,347.26,Pending
+TXN-13201,Europe,Home,307.54,Fulfilled
+TXN-16057,Asia Pacific,Home,617.78,Fulfilled
+TXN-42092,Europe,Sports,872.79,Fulfilled
+TXN-72277,North America,Apparel,949.4,Fulfilled
+TXN-90120,Europe,Home,150.61,Exception
+TXN-19545,Europe,Electronics,197.09,Pending
+TXN-69692,Europe,Home,947.5,Fulfilled
+TXN-64321,Europe,Home,749.71,Fulfilled
+TXN-92544,North America,Home,888.84,Fulfilled
+TXN-85454,Latin America,Sports,242.5,Pending
+TXN-35485,Europe,Electronics,608.21,Fulfilled
+TXN-60328,Europe,Apparel,716.08,Fulfilled
+TXN-74799,Asia Pacific,Electronics,696.11,Fulfilled
+TXN-62383,Europe,Apparel,437.74,Fulfilled
+TXN-41979,Asia Pacific,Sports,64.63,Fulfilled
+TXN-29342,Latin America,Sports,603.78,Pending
+TXN-95990,North America,Sports,290.45,Fulfilled
+TXN-10726,North America,Sports,477.74,Fulfilled
+TXN-23970,Latin America,Apparel,959.7,Fulfilled
+TXN-65724,North America,Home,429.08,Fulfilled
+TXN-38683,Latin America,Apparel,847.81,Exception
+TXN-33053,Latin America,Electronics,229.11,Fulfilled
+TXN-77889,Latin America,Sports,688.84,Fulfilled
+TXN-70889,North America,Sports,978.16,Fulfilled
+TXN-16582,Asia Pacific,Electronics,146.8,Fulfilled
+TXN-83060,Latin America,Apparel,57.9,Fulfilled
+TXN-42662,Europe,Home,461.9,Fulfilled
+TXN-25906,North America,Home,137.99,Fulfilled
+TXN-69829,Latin America,Electronics,760.97,Fulfilled
+TXN-27477,Latin America,Home,918.82,Fulfilled
+TXN-70901,Europe,Apparel,462.32,Fulfilled
+TXN-97500,Asia Pacific,Apparel,295.78,Fulfilled
+TXN-79616,Asia Pacific,Electronics,462.68,Fulfilled
+TXN-83259,Asia Pacific,Apparel,737.28,Pending
+TXN-88047,Latin America,Sports,58.6,Pending
+TXN-51588,Latin America,Electronics,609.98,Fulfilled
+TXN-68008,Latin America,Apparel,632.63,Fulfilled
+TXN-90301,North America,Electronics,655.8,Fulfilled
+TXN-76162,Europe,Home,279.92,Fulfilled
+TXN-65933,Latin America,Apparel,728.35,Pending
+TXN-81810,Europe,Sports,136.82,Fulfilled
+TXN-68446,Europe,Apparel,239.31,Fulfilled
+TXN-30861,Asia Pacific,Electronics,883.6,Pending
+TXN-72216,North America,Electronics,751.79,Pending
+TXN-68991,Latin America,Apparel,63.06,Fulfilled
+TXN-43972,Asia Pacific,Sports,285.96,Fulfilled
+TXN-42406,Asia Pacific,Sports,253.69,Fulfilled
+TXN-93579,Latin America,Sports,307.27,Fulfilled
+TXN-46347,Europe,Electronics,285.18,Pending
+TXN-78327,Asia Pacific,Apparel,109.4,Pending
+TXN-73517,Europe,Home,485.99,Fulfilled
+TXN-92149,North America,Electronics,-99.99,Fulfilled
+TXN-41358,Europe,Sports,626.4,Pending
+TXN-45992,North America,Apparel,689.23,Fulfilled
+TXN-67654,Europe,Sports,127.09,Fulfilled
+TXN-20155,Asia Pacific,Home,953.92,Fulfilled
+TXN-47450,Asia Pacific,Sports,846.57,Fulfilled
+TXN-40735,North America,Sports,-99.99,Fulfilled
+TXN-45614,Latin America,Home,831.83,Fulfilled
+TXN-54020,North America,Apparel,936.07,Fulfilled
+TXN-51904,North America,Electronics,567.04,Fulfilled
+TXN-80798,Europe,Apparel,240.27,Fulfilled
+TXN-20561,Europe,Home,635.94,Fulfilled
+TXN-28136,North America,Sports,-99.99,Fulfilled
+TXN-29769,Asia Pacific,Apparel,751.02,Pending
+TXN-40311,Europe,Electronics,545.38,Fulfilled
+TXN-60205,Latin America,Home,115.04,Fulfilled
+TXN-30028,Europe,Apparel,402.56,Fulfilled
+TXN-38043,Europe,Electronics,924.73,Pending
+TXN-18418,Latin America,Home,605.23,Fulfilled
+TXN-64377,North America,Electronics,561.42,Fulfilled
+TXN-63424,Latin America,Home,305.41,Fulfilled
+TXN-53369,North America,Sports,400.03,Fulfilled
+TXN-81121,North America,Apparel,900.58,Fulfilled
+TXN-71069,North America,Electronics,683.14,Fulfilled
+TXN-64496,Latin America,Home,798.02,Fulfilled
+TXN-18161,North America,Electronics,481.63,Fulfilled
+TXN-37110,Asia Pacific,Electronics,648.73,Fulfilled
+TXN-65069,Latin America,Apparel,285.96,Fulfilled
+TXN-61049,Asia Pacific,Sports,720.19,Fulfilled
+TXN-86556,North America,Electronics,456.22,Fulfilled
+TXN-12560,Europe,Home,470.42,Fulfilled
+TXN-85456,North America,Home,666.86,Fulfilled
+TXN-59857,Asia Pacific,Sports,939.47,Fulfilled
+TXN-72518,Asia Pacific,Home,110.81,Pending
+TXN-10772,Latin America,Sports,833.51,Exception
+TXN-56105,Europe,Home,327.76,Fulfilled
+TXN-49139,Latin America,Apparel,471.72,Fulfilled
+TXN-61116,Asia Pacific,Electronics,70.82,Fulfilled
+TXN-64921,North America,Apparel,335.99,Pending
+TXN-80545,Europe,Electronics,527.5,Fulfilled
+TXN-81582,North America,Electronics,103.37,Fulfilled
+TXN-89069,North America,Electronics,516.54,Fulfilled
+TXN-38906,Europe,Apparel,930.76,Fulfilled
+TXN-73993,Latin America,Electronics,150.12,Pending
+TXN-38760,North America,Apparel,776.22,Fulfilled
+TXN-45774,Asia Pacific,Sports,439.19,Fulfilled
+TXN-67125,North America,Home,672.42,Pending
+TXN-73654,Europe,Home,297.22,Fulfilled
+TXN-13804,Europe,Electronics,201.52,Fulfilled
+TXN-60968,Europe,Apparel,202.44,Fulfilled
+TXN-54057,Latin America,Home,116.97,Exception
+TXN-97670,North America,Apparel,226.36,Fulfilled
+TXN-99016,Latin America,Apparel,681.01,Fulfilled
+TXN-62994,Latin America,Electronics,887.61,Fulfilled
+TXN-31632,Europe,Home,823.42,Fulfilled
+TXN-71261,Europe,Electronics,700.88,Fulfilled
+TXN-26728,Latin America,Electronics,154.91,Fulfilled
+TXN-91560,North America,Home,324.73,Fulfilled
+TXN-80008,Asia Pacific,Home,344.32,Pending
+TXN-13534,Latin America,Sports,287.46,Fulfilled
+TXN-61645,North America,Sports,539.26,Fulfilled
+TXN-87580,Europe,Apparel,558.78,Fulfilled
+TXN-83975,Europe,Home,389.04,Fulfilled
+TXN-96900,North America,Sports,386.1,Pending
+TXN-13552,Asia Pacific,Apparel,837.13,Fulfilled
+TXN-21003,Europe,Apparel,799.83,Fulfilled
+TXN-94246,Europe,Apparel,342.41,Fulfilled
+TXN-66179,Europe,Sports,918.1,Fulfilled
+TXN-27786,North America,Home,955.17,Fulfilled
+TXN-70515,Latin America,Electronics,360.41,Fulfilled
+TXN-33819,Europe,Apparel,386.7,Fulfilled
+TXN-16590,Latin America,Sports,530.35,Fulfilled
+TXN-44099,Asia Pacific,Sports,944.06,Fulfilled
+TXN-59689,Europe,Electronics,882.5,Fulfilled
+TXN-52906,Europe,Electronics,147.44,Exception
+TXN-37742,Asia Pacific,Sports,423.09,Fulfilled
+TXN-69598,Europe,Home,575.7,Fulfilled
+TXN-52840,Latin America,Electronics,527.98,Fulfilled
+TXN-54236,North America,Sports,234.17,Fulfilled
+TXN-59692,Latin America,Electronics,865.88,Fulfilled
+TXN-46471,North America,Home,693.09,Pending
+TXN-65255,North America,Apparel,846.01,Fulfilled
+TXN-43065,Latin America,Electronics,865.83,Pending
+TXN-20735,Latin America,Home,760.94,Fulfilled
+TXN-71644,Latin America,Sports,467.25,Fulfilled
+TXN-12540,Latin America,Electronics,630.02,Pending
+TXN-80702,Asia Pacific,Electronics,202.35,Fulfilled
+TXN-16826,Europe,Sports,689.96,Exception
+TXN-55870,North America,Apparel,220.29,Fulfilled
+TXN-39389,Latin America,Sports,709.25,Pending
+TXN-95215,Latin America,Electronics,268.12,Fulfilled
+TXN-18993,Latin America,Sports,161.67,Fulfilled
+TXN-95426,Asia Pacific,Home,207.02,Fulfilled
+TXN-15276,Latin America,Sports,51.89,Fulfilled
+TXN-14067,Latin America,Electronics,732.8,Fulfilled
+TXN-42411,Latin America,Sports,745.78,Fulfilled
+TXN-36130,Europe,Apparel,-99.99,Fulfilled
+TXN-12671,Asia Pacific,Sports,203.29,Fulfilled
+TXN-91439,Latin America,Apparel,129.38,Fulfilled
+TXN-29973,North America,Home,68.17,Fulfilled
+TXN-41266,North America,Apparel,207.46,Fulfilled
+TXN-26544,North America,Sports,896.31,Fulfilled
+TXN-72070,Asia Pacific,Electronics,279.46,Fulfilled
+TXN-97747,Asia Pacific,Apparel,386.56,Fulfilled
+TXN-24993,North America,Home,150.08,Fulfilled
+TXN-83920,Latin America,Apparel,261.24,Pending
+TXN-38569,Asia Pacific,Apparel,543.26,Pending
+TXN-70952,North America,Apparel,627.37,Fulfilled
+TXN-43586,North America,Home,283.08,Fulfilled
+TXN-58351,Latin America,Sports,104.85,Fulfilled
+TXN-31992,Europe,Apparel,421.48,Fulfilled
+TXN-89415,Asia Pacific,Apparel,272.49,Fulfilled
+TXN-89593,Latin America,Electronics,258.58,Fulfilled
+TXN-25012,North America,Home,961.87,Fulfilled
+TXN-31465,North America,Apparel,635.49,Fulfilled
+TXN-50768,Latin America,Home,579.03,Fulfilled
+TXN-24168,Asia Pacific,Apparel,444.99,Pending
+TXN-85849,Europe,Sports,457.5,Fulfilled
+TXN-13365,Europe,Sports,563.86,Pending
+TXN-50888,North America,Apparel,711.61,Exception
+TXN-85470,Asia Pacific,Sports,717.04,Fulfilled
+TXN-98781,Europe,Apparel,213.11,Fulfilled
+TXN-59192,Asia Pacific,Sports,525.11,Fulfilled
+TXN-61990,Asia Pacific,Electronics,441.36,Exception
+TXN-35995,North America,Electronics,877,Exception
+TXN-19961,Europe,Electronics,649.85,Fulfilled
+TXN-87607,Latin America,Home,555.88,Fulfilled
+TXN-92213,North America,Home,-99.99,Fulfilled
+TXN-41830,Europe,Electronics,625.36,Fulfilled
+TXN-23356,Europe,Home,161.34,Fulfilled
+TXN-49529,Europe,Sports,370.35,Pending
+TXN-99687,Europe,Apparel,185.7,Fulfilled
+TXN-88697,Europe,Apparel,707.47,Fulfilled
+TXN-25866,Asia Pacific,Apparel,245.94,Fulfilled
+TXN-84177,North America,Electronics,422.27,Fulfilled
+TXN-15383,Asia Pacific,Home,900.89,Fulfilled
+TXN-55508,Latin America,Sports,244.1,Fulfilled
+TXN-79827,Europe,Sports,532.41,Pending
+TXN-66148,North America,Electronics,448.31,Pending
+TXN-96706,Europe,Sports,67.22,Fulfilled
+TXN-58571,North America,Sports,803.12,Pending
+TXN-19038,Asia Pacific,Sports,115.59,Fulfilled
+TXN-76317,North America,Sports,500.54,Fulfilled
+TXN-94874,Latin America,Home,582.64,Fulfilled
+TXN-54725,Latin America,Sports,647.01,Fulfilled
+TXN-11658,North America,Apparel,704.2,Pending
+TXN-65057,North America,Electronics,290.61,Fulfilled
+TXN-74251,North America,Home,59.48,Fulfilled
+TXN-23833,North America,Sports,737.27,Fulfilled
+TXN-66822,Latin America,Home,558.87,Fulfilled
+TXN-57472,Europe,Sports,844.31,Fulfilled
+TXN-93307,North America,Apparel,830.32,Fulfilled
+TXN-70258,North America,Electronics,851.16,Fulfilled
+TXN-30052,Latin America,Sports,510.84,Fulfilled
+TXN-67080,Latin America,Sports,366.95,Pending
+TXN-33086,Asia Pacific,Sports,801.98,Fulfilled
+TXN-78386,North America,Sports,478.73,Fulfilled
+TXN-95256,Asia Pacific,Electronics,224.27,Fulfilled
+TXN-45400,Latin America,Electronics,862.23,Fulfilled
+TXN-90728,Latin America,Apparel,888.43,Fulfilled
+TXN-80539,Europe,Electronics,492.99,Fulfilled
+TXN-73372,North America,Sports,121.91,Pending
+TXN-70931,Asia Pacific,Apparel,418.43,Fulfilled
+TXN-67091,Latin America,Apparel,813.36,Pending
+TXN-87656,Latin America,Apparel,906.69,Exception
+TXN-45179,Asia Pacific,Sports,243.3,Fulfilled
+TXN-52245,Europe,Home,113.62,Fulfilled
+TXN-42177,Latin America,Sports,883.48,Fulfilled
+TXN-21359,North America,Electronics,419.93,Exception
+TXN-46559,Latin America,Electronics,564.67,Pending
+TXN-69087,North America,Sports,969.66,Fulfilled
+TXN-41963,Asia Pacific,Sports,113.24,Fulfilled
+TXN-70910,North America,Apparel,665.9,Fulfilled
+TXN-84691,Asia Pacific,Sports,120.4,Exception
+TXN-89997,North America,Apparel,406.7,Exception
+TXN-97580,Asia Pacific,Electronics,813.62,Fulfilled
+TXN-59674,North America,Apparel,461.8,Fulfilled
+TXN-54092,Europe,Sports,997.32,Fulfilled
+TXN-13761,North America,Electronics,581.11,Fulfilled
+TXN-74789,North America,Home,355.1,Pending
+TXN-52600,Europe,Apparel,259.11,Fulfilled
+TXN-33834,Latin America,Electronics,382.99,Fulfilled
+TXN-73904,Latin America,Apparel,403.91,Fulfilled
+TXN-37802,North America,Electronics,115.28,Exception
+TXN-56507,Europe,Electronics,401.1,Fulfilled
+TXN-43862,North America,Apparel,491.03,Fulfilled
+TXN-54608,Asia Pacific,Home,736.6,Fulfilled
+TXN-46655,Asia Pacific,Electronics,673.89,Exception
+TXN-88139,North America,Electronics,723.33,Pending
+TXN-46211,Latin America,Electronics,57.95,Fulfilled
+TXN-82848,Latin America,Home,256.78,Fulfilled
+TXN-11330,North America,Home,678.6,Fulfilled
+TXN-77715,North America,Sports,-99.99,Fulfilled
+TXN-35042,Asia Pacific,Apparel,55.05,Fulfilled
+TXN-21221,Latin America,Home,814.27,Pending
+TXN-41635,North America,Apparel,784.17,Fulfilled
+TXN-63271,Asia Pacific,Sports,571,Pending
+TXN-74038,Latin America,Apparel,113.14,Fulfilled
+TXN-82768,Europe,Home,778.19,Fulfilled
+TXN-41499,Asia Pacific,Apparel,604.53,Fulfilled
+TXN-72402,Latin America,Home,792.86,Fulfilled
+TXN-94659,Latin America,Apparel,764.16,Fulfilled
+TXN-74332,Asia Pacific,Home,812.85,Fulfilled
+TXN-68743,Europe,Home,542.11,Fulfilled
+TXN-12260,Asia Pacific,Apparel,183.31,Fulfilled
+TXN-22196,Latin America,Sports,687.6,Fulfilled
+TXN-48566,North America,Electronics,639.45,Exception
+TXN-39045,North America,Sports,755.14,Fulfilled
+TXN-63005,Asia Pacific,Apparel,211.39,Pending
+TXN-41890,Latin America,Sports,235.23,Fulfilled
+TXN-50135,North America,Home,895.89,Fulfilled
+TXN-97026,Latin America,Electronics,762.48,Fulfilled
+TXN-86225,Asia Pacific,Apparel,912.82,Pending
+TXN-58368,North America,Apparel,770.78,Fulfilled
+TXN-72031,Latin America,Apparel,617.3,Fulfilled
+TXN-82544,North America,Electronics,671.43,Fulfilled
+TXN-79588,Asia Pacific,Home,894.67,Fulfilled
+TXN-55056,Latin America,Apparel,599.87,Fulfilled
+TXN-65771,North America,Sports,650.77,Fulfilled
+TXN-82140,Asia Pacific,Apparel,198.65,Fulfilled
+TXN-53357,North America,Apparel,-99.99,Pending
+TXN-56112,North America,Apparel,730.58,Fulfilled
+TXN-69473,Europe,Apparel,307.4,Fulfilled
+TXN-45509,Europe,Home,242.14,Fulfilled
+TXN-50189,Asia Pacific,Sports,348.14,Fulfilled
+TXN-42951,Europe,Home,279.43,Fulfilled
+TXN-40217,Asia Pacific,Sports,254.17,Fulfilled
+TXN-25814,Europe,Apparel,453.61,Exception
+TXN-35242,North America,Electronics,912.45,Pending
+TXN-51359,Asia Pacific,Home,531.71,Pending
+TXN-25670,Asia Pacific,Electronics,228.52,Fulfilled
+TXN-80236,North America,Home,123.12,Fulfilled
+TXN-34267,Asia Pacific,Apparel,711.35,Fulfilled
+TXN-35105,Asia Pacific,Home,413.66,Fulfilled
+TXN-38361,Europe,Apparel,830.74,Fulfilled
+TXN-73464,Asia Pacific,Home,676.54,Fulfilled
+TXN-46241,Latin America,Apparel,806.43,Fulfilled
+TXN-87278,North America,Apparel,308.35,Fulfilled
+TXN-78765,Europe,Sports,707.74,Fulfilled
+TXN-88222,Europe,Apparel,300.86,Fulfilled
+TXN-47093,Latin America,Sports,942.12,Fulfilled
+TXN-23176,North America,Apparel,654.56,Fulfilled
+TXN-35443,North America,Electronics,358.29,Fulfilled
+TXN-48829,Europe,Apparel,306.04,Fulfilled
+TXN-39816,Asia Pacific,Electronics,231.38,Pending
+TXN-57301,Europe,Electronics,709.91,Fulfilled
+TXN-33519,North America,Apparel,257.78,Fulfilled
+TXN-49618,Latin America,Electronics,615.54,Fulfilled
+TXN-11854,Europe,Sports,301.4,Fulfilled
+TXN-80010,North America,Home,678.87,Pending
+TXN-26591,Europe,Apparel,824.19,Fulfilled
+TXN-45954,Asia Pacific,Electronics,789.12,Fulfilled
+TXN-15965,Europe,Apparel,772.81,Pending
+TXN-17146,Europe,Sports,228.34,Fulfilled
+TXN-82529,North America,Apparel,133.97,Fulfilled
+TXN-48290,North America,Apparel,714,Fulfilled
+TXN-26551,North America,Electronics,399.93,Fulfilled
+TXN-93606,Europe,Sports,460.73,Fulfilled
+TXN-74340,Asia Pacific,Home,79.59,Fulfilled
+TXN-23446,Latin America,Home,296.6,Exception
+TXN-11607,Latin America,Electronics,-99.99,Fulfilled
+TXN-85243,North America,Apparel,885.23,Fulfilled
+TXN-47268,North America,Electronics,281.23,Fulfilled
+TXN-71524,Europe,Electronics,579.47,Pending
+TXN-72746,Latin America,Electronics,87.03,Pending
+TXN-67733,North America,Apparel,683.51,Fulfilled
+TXN-54657,Asia Pacific,Sports,356.88,Fulfilled
+TXN-34164,Asia Pacific,Electronics,903.02,Fulfilled
+TXN-16734,North America,Apparel,893.71,Fulfilled
+TXN-43092,North America,Sports,359.03,Fulfilled
+TXN-72616,Latin America,Electronics,905.91,Fulfilled
+TXN-24953,Latin America,Home,996.35,Fulfilled
+TXN-18564,Europe,Sports,834.14,Pending
+TXN-62521,Latin America,Electronics,852.63,Fulfilled
+TXN-74454,Asia Pacific,Sports,286.56,Exception
+TXN-19710,Asia Pacific,Sports,597.87,Fulfilled
+TXN-85631,North America,Sports,113.89,Fulfilled
+TXN-92502,Latin America,Sports,140.17,Fulfilled
+TXN-99974,Europe,Sports,998.95,Fulfilled
+TXN-17026,Asia Pacific,Sports,360.31,Fulfilled
+TXN-29887,Asia Pacific,Electronics,760.77,Fulfilled
+TXN-29555,Europe,Home,816.33,Fulfilled
+TXN-83772,Europe,Apparel,865.12,Fulfilled
+TXN-49824,Asia Pacific,Sports,997.75,Fulfilled
+TXN-21164,Asia Pacific,Apparel,279.42,Fulfilled
+TXN-42530,Europe,Electronics,88.33,Fulfilled
+TXN-25525,Asia Pacific,Sports,440.63,Fulfilled
+TXN-83147,North America,Home,173.58,Pending
+TXN-64548,North America,Apparel,71.3,Fulfilled
+TXN-89471,Europe,Sports,392.41,Fulfilled
+TXN-88135,Latin America,Electronics,794.55,Fulfilled
+TXN-91057,Europe,Home,587.87,Fulfilled
+TXN-39581,Europe,Apparel,347.14,Exception
+TXN-78494,Latin America,Apparel,671.62,Fulfilled
+TXN-59856,Latin America,Sports,270.42,Fulfilled
+TXN-69049,Latin America,Home,63.66,Fulfilled
+TXN-68028,North America,Home,776.14,Fulfilled
+TXN-48974,Asia Pacific,Home,642.56,Exception
+TXN-87139,North America,Home,774.19,Fulfilled
+TXN-66207,Asia Pacific,Electronics,86.99,Fulfilled
+TXN-50026,North America,Home,845.26,Fulfilled
+TXN-84531,Asia Pacific,Apparel,638.55,Fulfilled
+TXN-91399,North America,Apparel,585.23,Fulfilled
+TXN-17894,Latin America,Electronics,643.38,Fulfilled
+TXN-89905,Europe,Apparel,871.21,Fulfilled
+TXN-23006,North America,Apparel,607.59,Pending
+TXN-37235,Asia Pacific,Home,601.9,Fulfilled
+TXN-91987,Latin America,Apparel,991.15,Fulfilled
+TXN-37659,North America,Electronics,768.89,Fulfilled
+TXN-44687,North America,Home,470.18,Exception
+TXN-96563,Latin America,Sports,722.03,Fulfilled
+TXN-20641,North America,Home,419.77,Fulfilled
+TXN-30585,Europe,Electronics,267.43,Fulfilled
+TXN-41439,North America,Home,617.01,Fulfilled
+TXN-32782,Europe,Home,931.77,Fulfilled
+TXN-82350,Europe,Electronics,932.68,Fulfilled
+TXN-19838,Latin America,Home,374.81,Fulfilled
+TXN-30517,North America,Electronics,551.29,Fulfilled
+TXN-10350,Latin America,Electronics,251.05,Fulfilled
+TXN-63545,North America,Sports,995.85,Pending
+TXN-69048,North America,Apparel,982.06,Exception
+TXN-87832,Asia Pacific,Apparel,667.03,Fulfilled
+TXN-71592,North America,Home,814.19,Fulfilled
+TXN-48175,Latin America,Home,729.35,Fulfilled
+TXN-14278,Europe,Sports,613.5,Fulfilled
+TXN-40340,North America,Sports,100.68,Pending
+TXN-47762,Asia Pacific,Sports,482.03,Fulfilled
+TXN-47056,Latin America,Electronics,691.05,Fulfilled
+TXN-69510,North America,Sports,693.66,Fulfilled
+TXN-19329,Latin America,Sports,404.47,Fulfilled
+TXN-40595,Asia Pacific,Home,944.61,Fulfilled
+TXN-44675,Asia Pacific,Sports,208.99,Fulfilled
+TXN-91927,Latin America,Electronics,525.34,Fulfilled
+TXN-87304,North America,Electronics,706.34,Fulfilled
+TXN-96662,Europe,Home,712.28,Fulfilled
+TXN-35928,Asia Pacific,Sports,666.21,Pending
+TXN-65723,North America,Sports,311.52,Fulfilled
+TXN-25043,North America,Electronics,198.4,Pending
+TXN-81376,Europe,Sports,654.14,Fulfilled
+TXN-39466,Asia Pacific,Sports,619.34,Fulfilled
+TXN-94886,Asia Pacific,Sports,220.39,Fulfilled
+TXN-29528,North America,Apparel,719.88,Pending
+TXN-44816,North America,Home,482.41,Pending
+TXN-28643,Europe,Apparel,684.37,Fulfilled
+TXN-19359,Europe,Home,845.5,Pending
+TXN-17816,Asia Pacific,Electronics,211.24,Pending
+TXN-31747,Latin America,Sports,68.19,Fulfilled
+TXN-50319,Asia Pacific,Home,790.15,Fulfilled
+TXN-87993,North America,Apparel,629.21,Pending
+TXN-84607,Asia Pacific,Sports,714.66,Pending
+TXN-47828,Latin America,Electronics,846.25,Fulfilled
+TXN-67560,Europe,Home,812.67,Exception
+TXN-26299,Latin America,Home,962.87,Fulfilled
+TXN-71433,Latin America,Home,559.14,Fulfilled
+TXN-49857,Latin America,Sports,514.07,Fulfilled
+TXN-62757,Europe,Apparel,431.79,Fulfilled
+TXN-45683,Latin America,Apparel,196.01,Fulfilled
+TXN-75597,Latin America,Home,593.98,Fulfilled
+TXN-80776,Latin America,Electronics,313.16,Exception
+TXN-74722,North America,Electronics,925.24,Fulfilled
+TXN-67377,Latin America,Apparel,604.03,Fulfilled
+TXN-20543,Europe,Electronics,613.2,Fulfilled
+TXN-88385,Latin America,Apparel,387.18,Fulfilled
+TXN-15224,Latin America,Home,99.39,Pending
+TXN-66626,Europe,Apparel,80.16,Fulfilled
+TXN-52247,Latin America,Apparel,452.17,Pending
+TXN-89129,Europe,Home,130.34,Fulfilled
+TXN-42816,Latin America,Electronics,626.5,Fulfilled
+TXN-13390,Europe,Apparel,886.92,Fulfilled
+TXN-21970,Latin America,Apparel,888.77,Fulfilled
+TXN-40005,Latin America,Home,676.09,Fulfilled
+TXN-98381,North America,Electronics,250.67,Fulfilled
+TXN-85392,North America,Apparel,869.85,Fulfilled
+TXN-86955,Latin America,Home,891.79,Fulfilled
+TXN-12719,Latin America,Apparel,236.82,Fulfilled
+TXN-98117,Asia Pacific,Sports,750.55,Fulfilled
+TXN-45325,Europe,Home,322.19,Fulfilled
+TXN-85529,Asia Pacific,Electronics,812.51,Fulfilled
+TXN-15273,North America,Electronics,997.38,Pending
+TXN-32962,North America,Electronics,78.52,Fulfilled
+TXN-71669,North America,Electronics,902.5,Fulfilled
+TXN-78021,North America,Apparel,641.5,Exception
+TXN-95394,Latin America,Apparel,974.71,Fulfilled
+TXN-67963,North America,Electronics,491.76,Fulfilled
+TXN-46458,Latin America,Electronics,855.02,Fulfilled
+TXN-33788,Latin America,Electronics,109.27,Fulfilled
+TXN-86720,North America,Apparel,368.52,Pending
+TXN-67132,North America,Electronics,113.67,Pending
+TXN-93202,Europe,Electronics,976.58,Exception
+TXN-74451,Asia Pacific,Sports,826.13,Fulfilled
+TXN-21959,North America,Sports,859.92,Fulfilled
+TXN-71605,Europe,Electronics,941.07,Fulfilled
+TXN-55607,Europe,Home,130.85,Fulfilled
+TXN-63523,Asia Pacific,Electronics,416.32,Fulfilled
+TXN-53687,Latin America,Sports,117.48,Fulfilled
+TXN-52081,North America,Home,250.25,Fulfilled
+TXN-97835,Asia Pacific,Home,267.9,Fulfilled
+TXN-23710,North America,Electronics,495.65,Pending
+TXN-31079,Europe,Sports,305.13,Pending
+TXN-53228,Europe,Sports,145.93,Fulfilled
+TXN-63955,Latin America,Home,209.12,Fulfilled
+TXN-74942,Europe,Electronics,189.91,Fulfilled
+TXN-47777,Europe,Apparel,974.42,Pending
+TXN-96846,Asia Pacific,Apparel,771.33,Fulfilled
+TXN-62488,North America,Sports,969.37,Fulfilled
+TXN-82102,North America,Apparel,467.75,Fulfilled
+TXN-14809,Asia Pacific,Sports,314.45,Fulfilled
+TXN-69614,Latin America,Sports,808.38,Fulfilled
+TXN-21542,North America,Sports,359.94,Fulfilled
+TXN-51224,Europe,Apparel,334.41,Fulfilled
+TXN-43082,North America,Sports,270.88,Fulfilled
+TXN-52372,Europe,Home,173.2,Fulfilled
+TXN-25194,Latin America,Electronics,293.64,Fulfilled
+TXN-62976,Asia Pacific,Electronics,387.55,Pending
+TXN-77449,North America,Sports,690.29,Fulfilled
+TXN-10150,Asia Pacific,Electronics,109.44,Pending
+TXN-96200,North America,Apparel,249.98,Fulfilled
+TXN-81118,Europe,Apparel,818.57,Fulfilled
+TXN-70552,Asia Pacific,Electronics,189.58,Fulfilled
+TXN-64165,North America,Apparel,375.51,Fulfilled
+TXN-17104,Europe,Electronics,871.43,Fulfilled
+TXN-34586,Asia Pacific,Electronics,197.18,Fulfilled
+TXN-77952,Asia Pacific,Electronics,128.6,Fulfilled
+TXN-57419,North America,Sports,510.31,Fulfilled
+TXN-91609,North America,Electronics,337.3,Pending
+TXN-75338,North America,Sports,585.24,Pending
+TXN-91973,Europe,Electronics,813.61,Fulfilled
+TXN-67939,North America,Electronics,180.29,Exception
+TXN-16764,Asia Pacific,Electronics,601.66,Fulfilled
+TXN-36680,Asia Pacific,Apparel,530.23,Fulfilled
+TXN-45003,North America,Sports,186.87,Pending
+TXN-81987,North America,Sports,642.8,Fulfilled
+TXN-27172,Latin America,Electronics,309.96,Fulfilled
+TXN-47752,Asia Pacific,Electronics,513.44,Fulfilled
+TXN-67424,Europe,Apparel,128.16,Pending
+TXN-73532,Latin America,Apparel,486.6,Pending
+TXN-25915,North America,Apparel,341.14,Fulfilled
+TXN-13783,North America,Sports,831.26,Fulfilled
+TXN-92578,Asia Pacific,Sports,104.13,Fulfilled
+TXN-89806,North America,Sports,447.68,Fulfilled
+TXN-41365,Europe,Electronics,485.51,Fulfilled
+TXN-30758,Asia Pacific,Sports,738.76,Fulfilled
+TXN-50730,North America,Home,595.57,Fulfilled
+TXN-82199,Asia Pacific,Home,683.85,Fulfilled
+TXN-11792,North America,Apparel,788.2,Fulfilled
+TXN-82384,North America,Sports,869.09,Fulfilled
+TXN-63476,North America,Home,348.18,Pending
+TXN-22217,Europe,Apparel,561.12,Fulfilled
+TXN-39451,Europe,Sports,848.1,Fulfilled
+TXN-24871,Asia Pacific,Electronics,989.98,Fulfilled
+TXN-70482,North America,Home,895.04,Fulfilled
+TXN-25396,North America,Electronics,402.89,Fulfilled
+TXN-94896,Europe,Sports,235.41,Fulfilled
+TXN-30181,North America,Home,514.92,Fulfilled
+TXN-75323,Europe,Sports,754.56,Fulfilled
+TXN-48254,North America,Electronics,517.94,Fulfilled
+TXN-76698,Asia Pacific,Home,509.02,Fulfilled
+TXN-45838,North America,Electronics,846.32,Exception
+TXN-64459,North America,Sports,393.33,Fulfilled
+TXN-73242,Latin America,Sports,866.8,Fulfilled
+TXN-71894,Europe,Electronics,436.46,Fulfilled
+TXN-41946,North America,Home,361.82,Fulfilled
+TXN-69871,North America,Electronics,481.29,Fulfilled
+TXN-82255,Latin America,Sports,774.32,Fulfilled
+TXN-28958,Latin America,Electronics,169.7,Fulfilled
+TXN-60277,Europe,Sports,236.6,Fulfilled
+TXN-34983,Latin America,Electronics,953.87,Fulfilled
+TXN-88561,Asia Pacific,Home,216.72,Fulfilled
+TXN-76616,Latin America,Home,589.34,Fulfilled
+TXN-27892,Asia Pacific,Electronics,600.35,Fulfilled
+TXN-19150,Europe,Electronics,515.14,Fulfilled
+TXN-46208,Europe,Home,662.51,Fulfilled
+TXN-64387,Europe,Sports,268.34,Fulfilled
+TXN-54548,Europe,Home,575.03,Pending
+TXN-76550,Europe,Sports,403.56,Fulfilled
+TXN-45018,Asia Pacific,Electronics,678.58,Pending
+TXN-10336,Asia Pacific,Electronics,184.16,Fulfilled
+TXN-47072,Europe,Sports,592.33,Fulfilled
+TXN-49132,Latin America,Electronics,226.01,Fulfilled
+TXN-86931,North America,Sports,314.71,Pending
+TXN-86011,Europe,Apparel,257.77,Fulfilled
+TXN-96499,Latin America,Home,223.7,Fulfilled
+TXN-74178,North America,Apparel,834.43,Fulfilled
+TXN-29476,Europe,Sports,-99.99,Fulfilled
+TXN-68529,Europe,Home,930.77,Fulfilled
+TXN-80592,Asia Pacific,Sports,971.43,Pending
+TXN-73483,North America,Home,592.7,Exception
+TXN-55236,North America,Home,185.85,Fulfilled
+TXN-53573,Latin America,Home,405.82,Pending
+TXN-82340,Asia Pacific,Home,807.85,Fulfilled
+TXN-81228,Asia Pacific,Sports,399.02,Fulfilled
+TXN-59441,Asia Pacific,Home,132.67,Fulfilled
+TXN-69682,Asia Pacific,Home,578.95,Fulfilled
+TXN-52176,North America,Apparel,852.86,Exception
+TXN-34727,North America,Electronics,806.13,Fulfilled
+TXN-41300,Europe,Electronics,216.37,Fulfilled
+TXN-84946,Europe,Apparel,689.13,Fulfilled
+TXN-60196,Asia Pacific,Apparel,259.48,Fulfilled
+TXN-40613,Asia Pacific,Sports,257.3,Fulfilled
+TXN-63841,Asia Pacific,Sports,880.37,Exception
+TXN-15720,Europe,Sports,287.19,Pending
+TXN-51704,Latin America,Apparel,300.08,Fulfilled
+TXN-71993,Latin America,Apparel,50.62,Fulfilled
+TXN-59968,Europe,Home,877.14,Fulfilled
+TXN-60604,Europe,Sports,802.97,Fulfilled
+TXN-96991,Europe,Sports,645.96,Fulfilled
+TXN-95461,Europe,Sports,762.75,Fulfilled
+TXN-29936,Europe,Electronics,194.45,Fulfilled
+TXN-74923,Europe,Home,485.41,Fulfilled
+TXN-14852,Asia Pacific,Sports,383.66,Fulfilled
+TXN-26547,Asia Pacific,Sports,139.09,Fulfilled
+TXN-75836,Asia Pacific,Sports,511.82,Fulfilled
+TXN-87356,Asia Pacific,Electronics,924.7,Fulfilled
+TXN-53515,Europe,Electronics,88.06,Pending
+TXN-23154,Latin America,Apparel,326.89,Fulfilled
+TXN-67711,North America,Home,247.16,Pending
+TXN-23069,Europe,Apparel,276.24,Fulfilled
+TXN-78937,North America,Home,913.01,Fulfilled
+TXN-69890,Latin America,Electronics,494.67,Fulfilled
+TXN-12011,Asia Pacific,Sports,492.98,Pending
+TXN-28894,Latin America,Apparel,772.55,Fulfilled
+TXN-63736,Europe,Sports,196.77,Fulfilled
+TXN-95823,Asia Pacific,Apparel,512.9,Fulfilled
+TXN-30232,Europe,Electronics,458.49,Fulfilled
+TXN-19807,Asia Pacific,Electronics,617.07,Fulfilled
+TXN-71537,North America,Electronics,999.58,Pending
+TXN-44737,North America,Apparel,780.98,Fulfilled
+TXN-54375,North America,Home,427.97,Fulfilled
+TXN-91691,Latin America,Apparel,836.18,Fulfilled
+TXN-62098,Europe,Home,212.17,Fulfilled
+TXN-95175,Latin America,Apparel,78.94,Fulfilled
+TXN-20527,North America,Apparel,244.23,Fulfilled
+TXN-53065,Europe,Electronics,373.39,Fulfilled
+TXN-98389,North America,Sports,535.05,Fulfilled
+TXN-79942,Latin America,Sports,634.37,Fulfilled
+TXN-59808,Latin America,Home,915.08,Pending
+TXN-51505,Latin America,Sports,534.36,Fulfilled
+TXN-92155,North America,Apparel,526.21,Fulfilled
+TXN-73956,Europe,Apparel,97.73,Fulfilled
+TXN-80912,Europe,Electronics,83.17,Fulfilled
+TXN-14705,North America,Electronics,573.6,Fulfilled
+TXN-90931,Europe,Sports,466.27,Fulfilled
+TXN-18968,North America,Home,847.22,Fulfilled
+TXN-40771,Europe,Sports,202.65,Exception
+TXN-92727,Asia Pacific,Sports,73.72,Fulfilled
+TXN-99705,Asia Pacific,Sports,476.59,Fulfilled
+TXN-47667,Latin America,Sports,275.6,Fulfilled
+TXN-39817,Asia Pacific,Apparel,97.13,Fulfilled
+TXN-21846,Asia Pacific,Home,738.37,Fulfilled
+TXN-66881,Asia Pacific,Apparel,156.01,Pending
+TXN-22903,North America,Home,627.9,Fulfilled
+TXN-93066,Asia Pacific,Electronics,317,Fulfilled
+TXN-23173,Asia Pacific,Sports,214.82,Fulfilled
+TXN-68153,Latin America,Apparel,410.76,Fulfilled
+TXN-31805,Asia Pacific,Home,811.37,Fulfilled
+TXN-49251,Asia Pacific,Electronics,-99.99,Fulfilled
+TXN-13794,Europe,Electronics,763.23,Fulfilled
+TXN-16028,Latin America,Sports,169.21,Fulfilled
+TXN-52516,Latin America,Home,784.13,Fulfilled
+TXN-17355,Latin America,Apparel,275.09,Exception
+TXN-48452,Latin America,Sports,693.52,Fulfilled
+TXN-56984,Latin America,Apparel,587.49,Pending
+TXN-59131,Latin America,Electronics,932.69,Fulfilled
+TXN-66450,North America,Apparel,417.96,Fulfilled
+TXN-29080,Asia Pacific,Apparel,112.86,Fulfilled
+TXN-42007,Latin America,Sports,68.2,Fulfilled
+TXN-79621,Asia Pacific,Apparel,835.52,Fulfilled
+TXN-64008,Asia Pacific,Sports,548.5,Fulfilled
+TXN-84177,North America,Electronics,786.48,Fulfilled
+TXN-99364,Latin America,Sports,272.7,Pending
+TXN-33600,Europe,Sports,377.83,Fulfilled
+TXN-32280,North America,Home,78.6,Fulfilled
+TXN-32946,Europe,Apparel,963.42,Fulfilled
+TXN-20350,Asia Pacific,Electronics,684.47,Pending
+TXN-89887,Asia Pacific,Sports,936.54,Fulfilled
+TXN-60140,North America,Electronics,302.22,Fulfilled
+TXN-91226,North America,Home,630.89,Fulfilled
+TXN-99539,Europe,Apparel,694.57,Fulfilled
+TXN-41566,Latin America,Sports,351.67,Pending
+TXN-75230,Europe,Apparel,855.7,Fulfilled
+TXN-86435,North America,Home,949.8,Fulfilled
+TXN-28758,Europe,Home,890.61,Pending
+TXN-40433,North America,Electronics,752.11,Fulfilled
+TXN-70443,Europe,Sports,313.59,Fulfilled
+TXN-93611,North America,Electronics,317.54,Fulfilled
+TXN-43289,North America,Home,965.19,Fulfilled
+TXN-70236,North America,Apparel,59.77,Fulfilled
+TXN-43466,Latin America,Electronics,730.25,Fulfilled
+TXN-97404,Europe,Electronics,720.93,Fulfilled
+TXN-11231,Europe,Apparel,641.56,Fulfilled
+TXN-70981,Europe,Electronics,990.6,Fulfilled
+TXN-47700,North America,Apparel,346.29,Pending
+TXN-98815,Europe,Sports,372.97,Fulfilled
+TXN-81643,Europe,Apparel,124.99,Fulfilled
+TXN-30706,North America,Sports,470.66,Fulfilled
+TXN-19681,Asia Pacific,Apparel,298,Fulfilled
+TXN-67898,North America,Home,376.22,Fulfilled
+TXN-55293,Europe,Home,842.84,Fulfilled
+TXN-87014,North America,Sports,938.71,Fulfilled
+TXN-49210,Asia Pacific,Sports,226.45,Fulfilled
+TXN-93746,North America,Home,403.88,Fulfilled
+TXN-65615,Europe,Sports,932.2,Fulfilled
+TXN-42780,Asia Pacific,Apparel,108.72,Fulfilled
+TXN-69878,Latin America,Apparel,137.74,Exception
+TXN-49599,Europe,Home,204.65,Fulfilled
+TXN-36111,Asia Pacific,Electronics,-99.99,Fulfilled
+TXN-60422,Asia Pacific,Apparel,192.95,Fulfilled
+TXN-73335,Latin America,Sports,969.67,Pending
+TXN-23979,North America,Electronics,474.38,Fulfilled
+TXN-41091,North America,Electronics,526.44,Fulfilled
+TXN-59986,Europe,Apparel,284.33,Fulfilled
+TXN-84963,Latin America,Apparel,497.41,Pending
+TXN-57049,North America,Electronics,678.82,Fulfilled
+TXN-85341,Latin America,Electronics,763.62,Fulfilled
+TXN-48780,North America,Home,766.17,Pending
+TXN-48696,Asia Pacific,Sports,599,Pending
+TXN-12875,North America,Home,909.14,Pending
+TXN-96275,Latin America,Apparel,826.54,Fulfilled
+TXN-61879,Asia Pacific,Home,769.2,Fulfilled
+TXN-45976,Asia Pacific,Home,102.83,Fulfilled
+TXN-11061,Asia Pacific,Home,56.53,Fulfilled
+TXN-84177,Latin America,Home,251.82,Fulfilled
+TXN-99889,Europe,Sports,-99.99,Fulfilled
+TXN-16428,Europe,Sports,440.64,Fulfilled
+TXN-89482,Europe,Electronics,432.29,Fulfilled
+TXN-75107,Latin America,Apparel,890.36,Fulfilled
+TXN-47512,Asia Pacific,Home,900.78,Fulfilled
+TXN-40162,Europe,Electronics,913.72,Fulfilled
+TXN-89569,Latin America,Electronics,348.18,Fulfilled
+TXN-56179,Europe,Electronics,706.5,Fulfilled
+TXN-38705,North America,Sports,308.05,Fulfilled
+TXN-93442,Europe,Home,231.08,Fulfilled
+TXN-34920,Europe,Home,225.4,Fulfilled
+TXN-91381,Asia Pacific,Apparel,375,Fulfilled
+TXN-42850,Latin America,Home,458.46,Pending
+TXN-98835,Asia Pacific,Home,839.4,Fulfilled
+TXN-96400,Asia Pacific,Electronics,163.9,Fulfilled
+TXN-99241,Asia Pacific,Apparel,748.18,Pending
+TXN-27927,Asia Pacific,Home,554.88,Fulfilled
+TXN-92345,Asia Pacific,Sports,323.55,Exception
+TXN-22735,Europe,Home,518.18,Pending
+TXN-92242,Asia Pacific,Electronics,334.94,Fulfilled
+TXN-94717,Asia Pacific,Sports,616.28,Exception
+TXN-15167,Latin America,Electronics,462.15,Fulfilled
+TXN-50492,North America,Home,206.19,Fulfilled
+TXN-67779,Europe,Sports,-99.99,Fulfilled
+TXN-14373,Europe,Apparel,569.36,Fulfilled
+TXN-85965,Europe,Apparel,907.29,Pending
+TXN-57823,Asia Pacific,Sports,376.76,Fulfilled
+TXN-27224,Asia Pacific,Sports,746.35,Fulfilled
+TXN-21813,Asia Pacific,Electronics,675.73,Fulfilled
+TXN-48680,Latin America,Sports,934.98,Fulfilled
+TXN-52823,North America,Electronics,829.93,Fulfilled
+TXN-64460,Asia Pacific,Home,588.27,Fulfilled
+TXN-33021,North America,Electronics,674.18,Pending
+TXN-36318,Latin America,Sports,903.47,Fulfilled
+TXN-27322,Europe,Sports,429.54,Pending
+TXN-80701,Asia Pacific,Home,360.45,Fulfilled
+TXN-57953,North America,Sports,60.27,Fulfilled
+TXN-79579,North America,Sports,835.22,Fulfilled
+TXN-75771,Asia Pacific,Apparel,810.93,Fulfilled
+TXN-45720,Europe,Apparel,149.23,Fulfilled
+TXN-31567,Europe,Home,598.01,Pending
+TXN-43681,Europe,Electronics,490.78,Fulfilled
+TXN-73156,Latin America,Apparel,162.77,Exception
+TXN-48684,North America,Electronics,981.54,Fulfilled
+TXN-54396,North America,Sports,-99.99,Fulfilled
+TXN-25095,North America,Apparel,113.87,Fulfilled
+TXN-71385,Latin America,Home,615.11,Exception
+TXN-19869,North America,Home,751.92,Fulfilled
+TXN-28449,Latin America,Home,80.82,Pending
+TXN-39571,Europe,Apparel,675.78,Pending
+TXN-98647,Asia Pacific,Electronics,555.68,Fulfilled
+TXN-98395,North America,Sports,148.1,Fulfilled
+TXN-62089,North America,Electronics,213.9,Fulfilled
+TXN-83048,Europe,Electronics,589.58,Fulfilled
+TXN-57942,Asia Pacific,Sports,331.54,Fulfilled
+TXN-21836,Latin America,Sports,941.4,Fulfilled
+TXN-61717,Asia Pacific,Apparel,827.8,Fulfilled
+TXN-11824,Europe,Apparel,984.39,Fulfilled
+TXN-44663,Europe,Apparel,296.69,Fulfilled
+TXN-80329,Asia Pacific,Apparel,971.24,Fulfilled
+TXN-26199,Latin America,Apparel,459.67,Fulfilled
+TXN-69609,Latin America,Sports,380.14,Fulfilled
+TXN-58311,North America,Electronics,97.83,Fulfilled
+TXN-98188,Latin America,Apparel,-99.99,Pending
+TXN-98125,Asia Pacific,Apparel,707.41,Fulfilled
+TXN-44362,Europe,Electronics,485.03,Fulfilled
+TXN-86619,North America,Apparel,265.2,Fulfilled
+TXN-59941,North America,Electronics,633.27,Fulfilled
+TXN-93695,Europe,Electronics,290.22,Fulfilled
+TXN-58689,Latin America,Sports,598.75,Pending
+TXN-24201,Europe,Home,391.25,Fulfilled
+TXN-98452,Latin America,Sports,832.37,Fulfilled
+TXN-40647,Europe,Home,829.66,Fulfilled
+TXN-71797,Asia Pacific,Home,503.48,Fulfilled
+TXN-13280,Latin America,Home,383.28,Fulfilled
+TXN-91205,Asia Pacific,Apparel,394.43,Fulfilled
+TXN-83584,North America,Sports,815.43,Fulfilled
+TXN-52992,Europe,Home,361.77,Fulfilled
+TXN-89964,North America,Electronics,248.61,Fulfilled
+TXN-39015,North America,Apparel,130.45,Fulfilled
+TXN-94889,North America,Sports,493.36,Exception
+TXN-18285,North America,Home,508.03,Fulfilled
+TXN-93283,Europe,Electronics,848.86,Fulfilled
+TXN-70852,North America,Sports,260.18,Fulfilled
+TXN-49608,Europe,Sports,411.94,Fulfilled
+TXN-95097,Europe,Apparel,817.99,Fulfilled
+TXN-63516,Asia Pacific,Sports,832.44,Fulfilled
+TXN-25292,Latin America,Apparel,415.38,Fulfilled
+TXN-28320,Latin America,Home,486.17,Fulfilled
+TXN-15943,Europe,Apparel,338.12,Fulfilled
+TXN-14877,Asia Pacific,Electronics,935.93,Fulfilled
+TXN-49893,Europe,Apparel,162.71,Fulfilled
+TXN-74569,Europe,Electronics,937.06,Fulfilled
+TXN-25220,Europe,Apparel,699.67,Fulfilled
+TXN-22739,Asia Pacific,Sports,554.99,Fulfilled
+TXN-40775,Latin America,Home,81.03,Fulfilled
+TXN-80457,Asia Pacific,Electronics,501.82,Fulfilled
+TXN-27781,North America,Apparel,437.36,Pending
+TXN-60940,Asia Pacific,Apparel,203.16,Fulfilled
+TXN-69459,Asia Pacific,Apparel,673.59,Fulfilled
+TXN-58629,Asia Pacific,Sports,972.59,Fulfilled
+TXN-97881,Asia Pacific,Sports,584.08,Exception
+TXN-80804,Latin America,Electronics,729.02,Fulfilled
+TXN-64935,North America,Electronics,115.03,Fulfilled
+TXN-86983,Latin America,Sports,446.78,Fulfilled
+TXN-30253,Latin America,Electronics,160.54,Fulfilled
+TXN-64379,Asia Pacific,Home,632.16,Fulfilled
+TXN-95841,Europe,Home,941.56,Fulfilled
+TXN-22978,Europe,Sports,678.69,Pending
+TXN-74139,Latin America,Electronics,122.96,Exception
+TXN-90694,Latin America,Apparel,386.93,Fulfilled
+TXN-63492,Asia Pacific,Home,573.13,Fulfilled
+TXN-46666,Latin America,Sports,433.05,Pending
+TXN-14288,Asia Pacific,Electronics,841.96,Fulfilled
+TXN-58566,Europe,Sports,823.94,Fulfilled
+TXN-38477,Europe,Apparel,631.24,Fulfilled
+TXN-68115,North America,Home,404.79,Fulfilled
+TXN-68287,Europe,Sports,292.57,Fulfilled
+TXN-40947,Latin America,Sports,150.58,Fulfilled
+TXN-57537,Europe,Sports,387.15,Fulfilled
+TXN-23022,Asia Pacific,Apparel,442.51,Fulfilled
+TXN-99873,Europe,Sports,692.03,Fulfilled
+TXN-58147,North America,Apparel,675.25,Fulfilled
+TXN-81364,Europe,Apparel,116.6,Pending
+TXN-94518,Asia Pacific,Apparel,425.5,Fulfilled
+TXN-57012,Asia Pacific,Home,222.69,Fulfilled
+TXN-17936,Latin America,Home,198.97,Pending
+TXN-62184,Europe,Sports,835.94,Pending
+TXN-46160,Asia Pacific,Sports,89.82,Fulfilled
+TXN-34878,North America,Home,448.22,Fulfilled
+TXN-26011,Latin America,Electronics,209.79,Fulfilled
+TXN-69600,North America,Home,885.36,Pending
+TXN-22015,Europe,Apparel,579.19,Exception
+TXN-96870,Europe,Home,269.81,Pending
+TXN-37801,Europe,Apparel,527.31,Fulfilled
+TXN-94109,Latin America,Sports,744.91,Fulfilled
+TXN-93819,Asia Pacific,Electronics,960.21,Fulfilled
+TXN-88269,Latin America,Sports,259.42,Fulfilled
+TXN-12799,North America,Apparel,891.87,Fulfilled
+TXN-16629,Latin America,Apparel,937.59,Fulfilled
+TXN-53713,North America,Apparel,920.6,Fulfilled
+TXN-41925,Latin America,Electronics,-99.99,Fulfilled
+TXN-26505,Asia Pacific,Home,648.33,Fulfilled
+TXN-84000,North America,Sports,433.05,Fulfilled
+TXN-36896,Europe,Sports,764.78,Fulfilled
+TXN-18992,Europe,Home,554.73,Fulfilled
+TXN-82641,Latin America,Sports,693.57,Fulfilled
+TXN-37152,Europe,Electronics,457.04,Fulfilled
+TXN-86858,North America,Sports,744.92,Exception
+TXN-38305,Europe,Apparel,833.25,Fulfilled
+TXN-40539,Asia Pacific,Home,189.11,Fulfilled
+TXN-53064,Asia Pacific,Electronics,841.28,Fulfilled
+TXN-29340,Latin America,Home,563.28,Fulfilled
+TXN-88116,North America,Electronics,852.43,Pending
+TXN-10371,Asia Pacific,Apparel,459.74,Fulfilled
+TXN-46342,Asia Pacific,Home,410.09,Pending
+TXN-28964,North America,Sports,919.31,Fulfilled
+TXN-27038,Europe,Electronics,288.61,Pending
+TXN-80807,Europe,Home,852,Fulfilled
+TXN-42853,Latin America,Sports,509.82,Pending
+TXN-32871,Europe,Home,538.39,Fulfilled
+TXN-24408,North America,Home,343.04,Fulfilled
+TXN-96646,Asia Pacific,Home,594.39,Fulfilled
+TXN-13379,Europe,Electronics,358.95,Pending
+TXN-27275,Latin America,Sports,87.31,Fulfilled
+TXN-11947,Europe,Apparel,308.4,Fulfilled
+TXN-56955,North America,Electronics,56.06,Pending
+TXN-41186,Latin America,Electronics,979.44,Fulfilled
+TXN-87182,Europe,Electronics,967.46,Fulfilled
+TXN-52437,Latin America,Apparel,425.4,Fulfilled
+TXN-12068,North America,Sports,741.95,Fulfilled
+TXN-32838,Asia Pacific,Sports,378.52,Pending
+TXN-44782,North America,Sports,687.54,Fulfilled
+TXN-16868,North America,Home,815.16,Fulfilled
+TXN-26614,North America,Home,949.42,Exception
+TXN-65176,North America,Home,430.2,Fulfilled
+TXN-78955,Asia Pacific,Apparel,794.13,Fulfilled
+TXN-24896,Asia Pacific,Home,302.63,Fulfilled
+TXN-18330,Latin America,Apparel,990.82,Fulfilled
+TXN-72422,Europe,Sports,74.48,Fulfilled
+TXN-68756,Asia Pacific,Home,623.35,Pending
+TXN-57453,Asia Pacific,Home,676.53,Fulfilled
+TXN-77271,Europe,Electronics,703.64,Fulfilled
+TXN-87812,Asia Pacific,Apparel,164.37,Fulfilled
+TXN-24293,North America,Sports,941.6,Fulfilled
+TXN-69245,North America,Electronics,222.12,Pending
+TXN-76039,Europe,Electronics,641.62,Pending
+TXN-39038,Latin America,Sports,261.54,Fulfilled
+TXN-90623,Latin America,Electronics,341.86,Fulfilled
+TXN-15683,Europe,Apparel,569.14,Fulfilled
+TXN-96363,Europe,Apparel,446.33,Fulfilled
+TXN-78347,North America,Home,202.21,Fulfilled
+TXN-49535,Latin America,Electronics,212.39,Fulfilled
+TXN-70036,Asia Pacific,Home,447.24,Fulfilled
+TXN-94323,North America,Electronics,769.42,Fulfilled
+TXN-14082,Europe,Apparel,903.07,Fulfilled
+TXN-17972,Latin America,Apparel,129.92,Fulfilled
+TXN-72781,Asia Pacific,Apparel,423.45,Fulfilled
+TXN-62640,Asia Pacific,Electronics,145.23,Fulfilled
+TXN-65872,North America,Apparel,65.76,Fulfilled
+TXN-99928,Latin America,Electronics,678.63,Exception
+TXN-24150,Latin America,Home,622.33,Fulfilled
+TXN-74260,Europe,Electronics,204.87,Fulfilled
+TXN-68138,Latin America,Home,272.12,Fulfilled
+TXN-19632,Latin America,Electronics,72.52,Pending
+TXN-20589,North America,Home,843.2,Exception
+TXN-52219,Latin America,Apparel,975.96,Fulfilled
+TXN-89730,Asia Pacific,Home,178.69,Fulfilled
+TXN-29442,North America,Apparel,269.9,Pending
+TXN-18609,North America,Apparel,874.99,Fulfilled
+TXN-26540,Europe,Home,930.14,Fulfilled
+TXN-46046,Latin America,Electronics,448.65,Fulfilled
+TXN-91830,Europe,Electronics,98.09,Fulfilled
+TXN-92978,Asia Pacific,Sports,87.42,Fulfilled
+TXN-86724,North America,Electronics,595.25,Fulfilled
+TXN-81874,North America,Sports,423.25,Fulfilled
+TXN-52622,North America,Electronics,77.22,Pending
+TXN-59925,Asia Pacific,Electronics,604.09,Fulfilled
+TXN-88301,Asia Pacific,Apparel,60.74,Pending
+TXN-79541,Europe,Sports,798,Fulfilled
+TXN-48652,Europe,Electronics,341.11,Fulfilled
+TXN-69469,Europe,Sports,88.25,Fulfilled
+TXN-76263,Latin America,Apparel,608.93,Pending
+TXN-89354,North America,Apparel,427.8,Fulfilled
+TXN-66387,North America,Sports,975.11,Fulfilled
+TXN-22999,Europe,Apparel,566.99,Pending
+TXN-24996,North America,Home,311.48,Fulfilled
+TXN-95814,Europe,Home,723.97,Exception
+TXN-95316,Latin America,Apparel,307.92,Fulfilled
+TXN-82264,Latin America,Home,909.03,Pending
+TXN-38183,Asia Pacific,Electronics,405.99,Fulfilled
+TXN-66370,Latin America,Sports,572.38,Fulfilled
+TXN-69186,Europe,Electronics,98.04,Fulfilled
+TXN-39949,Latin America,Sports,454.82,Fulfilled
+TXN-64239,Asia Pacific,Apparel,840.75,Fulfilled
+TXN-54424,North America,Electronics,815.37,Fulfilled
+TXN-69441,Europe,Apparel,263.1,Fulfilled
+TXN-62262,North America,Apparel,264.78,Fulfilled
+TXN-64524,Asia Pacific,Sports,826.44,Fulfilled
+TXN-22463,Asia Pacific,Sports,933.88,Fulfilled
+TXN-50966,Asia Pacific,Sports,140.59,Exception
+TXN-65936,North America,Electronics,477.56,Fulfilled
+TXN-50963,North America,Home,370.58,Fulfilled
+TXN-97177,North America,Sports,877.15,Fulfilled
+TXN-43408,North America,Sports,129.35,Fulfilled
+TXN-59060,Asia Pacific,Electronics,250.57,Fulfilled
+TXN-30006,Asia Pacific,Sports,764.84,Fulfilled
+TXN-72163,Europe,Electronics,98.73,Fulfilled
+TXN-18799,Europe,Apparel,517.91,Exception
+TXN-21957,North America,Sports,470,Fulfilled
+TXN-21188,Latin America,Sports,367.68,Fulfilled
+TXN-22219,Latin America,Apparel,424.84,Fulfilled
+TXN-66606,Asia Pacific,Apparel,553.44,Fulfilled
+TXN-22656,Asia Pacific,Apparel,203.3,Fulfilled
+TXN-58843,Asia Pacific,Sports,593.4,Fulfilled
+TXN-27054,Europe,Home,815.16,Fulfilled
+TXN-82924,Europe,Home,772.15,Fulfilled
+TXN-17861,Asia Pacific,Home,196.2,Fulfilled
+TXN-86869,Asia Pacific,Sports,191.79,Fulfilled
+TXN-83608,Asia Pacific,Apparel,304.77,Pending
+TXN-83620,Latin America,Sports,393.02,Fulfilled
+TXN-53207,Europe,Apparel,438.03,Pending
+TXN-97819,Latin America,Sports,695.71,Pending
+TXN-26021,Latin America,Sports,103.85,Fulfilled
+TXN-63845,Asia Pacific,Apparel,82.94,Fulfilled
+TXN-56346,Asia Pacific,Home,422.32,Fulfilled
+TXN-97207,North America,Apparel,712.31,Pending
+TXN-65435,North America,Electronics,233.76,Fulfilled
+TXN-16743,Latin America,Electronics,659.43,Fulfilled
+TXN-47700,Europe,Apparel,296.84,Fulfilled
+TXN-88696,Asia Pacific,Sports,891.78,Pending
+TXN-50953,Asia Pacific,Electronics,900.91,Fulfilled
+TXN-56090,Latin America,Electronics,332.42,Exception
+TXN-23579,North America,Sports,268.49,Fulfilled
+TXN-85748,Europe,Sports,440.74,Fulfilled
+TXN-76507,North America,Home,278.51,Fulfilled
+TXN-37884,North America,Sports,688.76,Fulfilled
+TXN-30280,North America,Apparel,834.76,Fulfilled
+TXN-96079,North America,Apparel,689.44,Fulfilled
+TXN-73201,Asia Pacific,Home,833.13,Exception
+TXN-39392,Asia Pacific,Electronics,427.14,Fulfilled
+TXN-24184,North America,Electronics,198.5,Pending
+TXN-55890,Europe,Sports,751.05,Fulfilled
+TXN-82910,Latin America,Apparel,392.45,Pending
+TXN-58176,Europe,Electronics,687.71,Fulfilled
+TXN-25058,Europe,Home,307.11,Pending
+TXN-46512,Europe,Home,127.17,Pending
+TXN-85248,North America,Apparel,992.95,Fulfilled
+TXN-39643,Asia Pacific,Home,198.39,Fulfilled
+TXN-66244,Europe,Home,989,Fulfilled
+TXN-83526,North America,Apparel,978.42,Fulfilled
+TXN-91490,Europe,Sports,804.13,Pending
+TXN-90422,Europe,Sports,676.45,Fulfilled
+TXN-98470,North America,Home,598.92,Fulfilled
+TXN-94239,Asia Pacific,Sports,872.8,Fulfilled
+TXN-82972,Asia Pacific,Sports,324.97,Pending
+TXN-13441,Latin America,Home,494.3,Exception
+TXN-89822,North America,Sports,638.42,Fulfilled
+TXN-96223,Latin America,Home,440.63,Fulfilled
+TXN-45054,Latin America,Electronics,456.11,Fulfilled
+TXN-13794,Latin America,Apparel,363.77,Fulfilled
+TXN-33647,Asia Pacific,Apparel,586.02,Fulfilled
+TXN-45818,North America,Sports,858.05,Fulfilled
+TXN-50499,Latin America,Sports,241.45,Fulfilled
+TXN-54541,North America,Sports,937.71,Fulfilled
+TXN-56009,North America,Apparel,704.63,Fulfilled
+TXN-10800,Asia Pacific,Electronics,832.11,Fulfilled
+TXN-33777,Latin America,Electronics,578.38,Fulfilled
+TXN-28776,Latin America,Apparel,790.54,Fulfilled
+TXN-84228,North America,Electronics,65.39,Fulfilled
+TXN-96159,Europe,Apparel,827.46,Fulfilled
+TXN-62531,Asia Pacific,Electronics,-99.99,Fulfilled
+TXN-19120,Asia Pacific,Home,895.42,Fulfilled
+TXN-28595,Asia Pacific,Home,992.36,Exception
+TXN-92991,Asia Pacific,Apparel,329.36,Fulfilled
+TXN-14018,Latin America,Electronics,249.8,Fulfilled
+TXN-22026,Latin America,Sports,777.1,Fulfilled
+TXN-79531,Europe,Electronics,290.38,Fulfilled
+TXN-38197,Asia Pacific,Home,872.28,Fulfilled
+TXN-59308,Asia Pacific,Home,147.7,Fulfilled
+TXN-65028,North America,Electronics,-99.99,Fulfilled
+TXN-69460,Latin America,Electronics,980.19,Fulfilled
+TXN-54681,Asia Pacific,Sports,690.15,Fulfilled
+TXN-30631,Europe,Sports,854.54,Fulfilled
+TXN-58503,Europe,Electronics,358.11,Fulfilled
+TXN-50846,Latin America,Electronics,692.66,Fulfilled
+TXN-52517,Europe,Electronics,614.53,Fulfilled
+TXN-84395,Europe,Electronics,622.99,Pending
+TXN-88148,Latin America,Apparel,698.41,Fulfilled
+TXN-21135,Asia Pacific,Electronics,596.59,Fulfilled
+TXN-16895,Asia Pacific,Sports,457.61,Pending
+TXN-30392,Europe,Home,-99.99,Fulfilled
+TXN-30632,Europe,Apparel,780.15,Fulfilled
+TXN-90981,Asia Pacific,Electronics,264.96,Fulfilled
+TXN-16522,Latin America,Home,707.74,Pending
+TXN-98338,Europe,Apparel,271.67,Pending
+TXN-20693,North America,Home,644.06,Fulfilled
+TXN-45665,Latin America,Electronics,759.72,Fulfilled
+TXN-68079,Europe,Electronics,257.78,Fulfilled
+TXN-96761,Europe,Sports,106.95,Fulfilled
+TXN-65576,North America,Electronics,174.43,Fulfilled
+TXN-73656,North America,Electronics,625.7,Fulfilled
+TXN-89570,Asia Pacific,Apparel,856.97,Fulfilled
+TXN-67939,Latin America,Sports,92.75,Fulfilled
+TXN-64287,Latin America,Apparel,747.44,Fulfilled
+TXN-45804,Asia Pacific,Home,374.25,Fulfilled
+TXN-38255,Latin America,Electronics,504.6,Fulfilled
+TXN-77154,Latin America,Home,932.42,Pending
+TXN-24918,Latin America,Apparel,365.37,Fulfilled
+TXN-55242,Latin America,Electronics,492.07,Fulfilled
+TXN-66349,Latin America,Electronics,63,Fulfilled
+TXN-24534,North America,Apparel,127.52,Fulfilled
+TXN-47125,Latin America,Apparel,295.66,Pending
+TXN-98895,North America,Apparel,-99.99,Fulfilled
+TXN-98930,Latin America,Apparel,649.81,Fulfilled
+TXN-87743,Asia Pacific,Apparel,455.08,Fulfilled
+TXN-73783,Europe,Electronics,570.74,Fulfilled
+TXN-79066,North America,Apparel,215.91,Pending
+TXN-97442,Latin America,Electronics,331.14,Fulfilled
+TXN-50425,Asia Pacific,Electronics,680.63,Fulfilled
+TXN-15952,Europe,Apparel,967.04,Fulfilled
+TXN-38903,North America,Apparel,97.9,Fulfilled
+TXN-61807,Europe,Sports,895.87,Pending
+TXN-88554,Asia Pacific,Electronics,598.04,Fulfilled
+TXN-17180,North America,Apparel,585.72,Pending
+TXN-11007,Europe,Apparel,525.26,Fulfilled
+TXN-36794,Latin America,Apparel,115.92,Fulfilled
+TXN-49507,North America,Sports,135.38,Fulfilled
+TXN-37686,Europe,Sports,620.87,Fulfilled
+TXN-27987,Asia Pacific,Home,373.91,Fulfilled
+TXN-43491,Asia Pacific,Electronics,921.4,Fulfilled
+TXN-47938,North America,Home,436.26,Fulfilled
+TXN-53007,Europe,Apparel,186.12,Fulfilled
+TXN-25726,North America,Sports,728.98,Fulfilled
+TXN-11013,North America,Sports,328.69,Fulfilled
+TXN-75193,Europe,Home,549.2,Fulfilled
+TXN-66446,Europe,Sports,712.94,Fulfilled
+TXN-33028,Latin America,Apparel,905.25,Fulfilled
+TXN-26932,Europe,Sports,802.58,Pending
+TXN-59834,Asia Pacific,Home,692.54,Fulfilled
+TXN-79806,North America,Apparel,695.65,Pending
+TXN-40161,North America,Home,948.63,Fulfilled
+TXN-75570,Asia Pacific,Sports,331.03,Fulfilled
+TXN-83233,Europe,Home,51.06,Fulfilled
+TXN-97562,Asia Pacific,Home,308.36,Fulfilled
+TXN-56421,Asia Pacific,Electronics,257,Fulfilled
+TXN-19447,Latin America,Sports,678.74,Fulfilled
+TXN-62044,Asia Pacific,Sports,652.03,Fulfilled
+TXN-15544,North America,Home,613.79,Fulfilled
+TXN-67176,Asia Pacific,Electronics,65.43,Fulfilled
+TXN-12456,North America,Sports,742.34,Pending
+TXN-70260,North America,Apparel,357.35,Fulfilled
+TXN-20205,North America,Home,681.8,Fulfilled
+TXN-51033,Europe,Sports,578.75,Fulfilled
+TXN-85465,Latin America,Apparel,375.59,Fulfilled
+TXN-66267,North America,Sports,177.85,Fulfilled
+TXN-85156,North America,Apparel,139.7,Fulfilled
+TXN-63008,Europe,Home,839.94,Pending
+TXN-93904,North America,Sports,922.48,Fulfilled
+TXN-64747,Asia Pacific,Sports,667.3,Fulfilled
+TXN-47947,Asia Pacific,Electronics,148.26,Pending
+TXN-25096,Latin America,Home,431.93,Pending
+TXN-63088,North America,Apparel,742.49,Fulfilled
+TXN-12733,Europe,Sports,790.83,Pending
+TXN-52568,Asia Pacific,Sports,162.31,Fulfilled
+TXN-32527,Europe,Apparel,50.03,Pending
+TXN-91018,Europe,Home,726.53,Fulfilled
+TXN-70305,Asia Pacific,Electronics,388.77,Fulfilled
+TXN-57428,Europe,Electronics,291.76,Fulfilled
+TXN-21551,Asia Pacific,Sports,62.25,Fulfilled
+TXN-67240,Europe,Apparel,563.28,Fulfilled
+TXN-23875,Asia Pacific,Sports,858.59,Fulfilled
+TXN-41891,North America,Apparel,959.75,Fulfilled
+TXN-67104,Latin America,Electronics,-99.99,Fulfilled
+TXN-87184,Asia Pacific,Home,538.74,Fulfilled
+TXN-62487,Asia Pacific,Apparel,130.8,Fulfilled
+TXN-78676,Latin America,Electronics,571.43,Fulfilled
+TXN-20308,Asia Pacific,Sports,410.98,Fulfilled
+TXN-61873,Asia Pacific,Apparel,626.78,Pending
+TXN-50668,Europe,Home,419.29,Fulfilled
+TXN-54500,Latin America,Sports,278.28,Fulfilled
+TXN-39041,North America,Sports,140.22,Fulfilled
+TXN-53655,Asia Pacific,Electronics,349.17,Fulfilled
+TXN-32037,Latin America,Apparel,141.81,Fulfilled
+TXN-20011,Europe,Sports,218.05,Fulfilled
+TXN-76910,North America,Home,987.97,Pending
+TXN-92998,Latin America,Apparel,471.9,Fulfilled
+TXN-24945,North America,Home,555.28,Fulfilled
+TXN-79547,North America,Sports,879.94,Fulfilled
+TXN-76840,North America,Home,995.79,Pending
+TXN-35415,Asia Pacific,Electronics,603.58,Fulfilled
+TXN-55793,Asia Pacific,Home,821.85,Fulfilled
+TXN-56019,Europe,Apparel,360.59,Fulfilled
+TXN-94599,Europe,Home,340.46,Fulfilled
+TXN-29358,Latin America,Home,432.57,Fulfilled
+TXN-40968,Europe,Electronics,688.88,Fulfilled
+TXN-23474,North America,Home,698.08,Pending
+TXN-29194,North America,Home,349.48,Fulfilled
+TXN-43550,Asia Pacific,Sports,176.55,Fulfilled
+TXN-35856,North America,Sports,650.78,Fulfilled
+TXN-32740,Latin America,Apparel,171.91,Fulfilled
+TXN-88957,North America,Sports,599.57,Fulfilled
+TXN-30036,North America,Sports,-99.99,Fulfilled
+TXN-95918,Latin America,Sports,715.58,Fulfilled
+TXN-19876,Europe,Sports,765.8,Fulfilled
+TXN-33218,Europe,Electronics,879.22,Fulfilled
+TXN-92306,Latin America,Sports,524.96,Fulfilled
+TXN-74764,Asia Pacific,Electronics,743.74,Pending
+TXN-70811,North America,Electronics,638.21,Fulfilled
+TXN-83889,Latin America,Sports,227.31,Fulfilled
+TXN-85952,North America,Home,74.41,Fulfilled
+TXN-68838,Asia Pacific,Electronics,320.31,Fulfilled
+TXN-99277,North America,Home,470.88,Pending
+TXN-83989,Latin America,Home,636.25,Fulfilled
+TXN-94278,North America,Sports,857.46,Fulfilled
+TXN-93269,Europe,Apparel,236.43,Fulfilled
+TXN-91857,Asia Pacific,Sports,169.27,Fulfilled
+TXN-52363,Asia Pacific,Apparel,965.31,Fulfilled
+TXN-92210,Asia Pacific,Apparel,152.64,Fulfilled
+TXN-51436,Latin America,Sports,504.57,Pending
+TXN-29786,Asia Pacific,Sports,-99.99,Pending
+TXN-67640,Europe,Apparel,564.31,Fulfilled
+TXN-18950,Latin America,Sports,131.73,Fulfilled
+TXN-71462,Europe,Apparel,104.18,Pending
+TXN-67961,North America,Home,150.21,Fulfilled
+TXN-92756,North America,Sports,606.31,Fulfilled
+TXN-49691,North America,Home,567.13,Fulfilled
+TXN-46002,North America,Electronics,272.05,Pending
+TXN-87518,Europe,Home,655.89,Pending
+TXN-17362,Latin America,Home,829.06,Fulfilled
+TXN-56129,Latin America,Apparel,89.5,Fulfilled
+TXN-76497,Asia Pacific,Home,523.22,Fulfilled
+TXN-19724,Europe,Sports,704.84,Fulfilled
+TXN-50685,North America,Apparel,289.7,Fulfilled
+TXN-70521,Europe,Electronics,342.38,Fulfilled
+TXN-69233,Asia Pacific,Sports,632.96,Fulfilled
+TXN-14929,Asia Pacific,Electronics,903.04,Pending
+TXN-17456,Europe,Home,819.43,Fulfilled
+TXN-58331,Europe,Sports,603.97,Fulfilled
+TXN-47627,Europe,Sports,743.71,Fulfilled
+TXN-20057,Latin America,Electronics,396.58,Fulfilled
+TXN-94497,North America,Sports,658.92,Fulfilled
+TXN-21835,Europe,Sports,492.87,Exception
+TXN-90610,Europe,Sports,230.44,Pending
+TXN-87867,Europe,Home,716.65,Fulfilled
+TXN-76462,Asia Pacific,Electronics,578.64,Fulfilled
+TXN-60394,Asia Pacific,Sports,390.69,Pending
+TXN-70648,Latin America,Apparel,915.77,Fulfilled
+TXN-86064,North America,Apparel,69.89,Fulfilled
+TXN-82655,Latin America,Apparel,349.98,Fulfilled
+TXN-15376,North America,Apparel,104.04,Pending
+TXN-68947,Asia Pacific,Home,778.2,Fulfilled
+TXN-84928,Asia Pacific,Sports,717,Fulfilled
+TXN-95437,Asia Pacific,Electronics,364.78,Pending
+TXN-34672,Latin America,Sports,691.88,Fulfilled
+TXN-52143,Europe,Home,426.14,Fulfilled
+TXN-89299,Europe,Apparel,768.44,Fulfilled
+TXN-72341,Asia Pacific,Home,481.47,Pending
+TXN-75715,Europe,Sports,441.67,Fulfilled
+TXN-29773,Europe,Electronics,937.99,Exception
+TXN-18109,Latin America,Home,288.34,Fulfilled
+TXN-69050,North America,Electronics,164.42,Fulfilled
+TXN-23566,Asia Pacific,Home,605.32,Exception
+TXN-55015,Asia Pacific,Electronics,970.86,Fulfilled
+TXN-21053,Latin America,Electronics,408.95,Fulfilled
+TXN-76132,Latin America,Apparel,108.93,Fulfilled
+TXN-94689,Europe,Electronics,372.34,Fulfilled
+TXN-32617,Asia Pacific,Apparel,530.64,Fulfilled
+TXN-15130,North America,Sports,203.83,Fulfilled
+TXN-42472,Latin America,Sports,675.2,Fulfilled
+TXN-67377,North America,Apparel,997.86,Pending
+TXN-67595,North America,Apparel,479.15,Fulfilled
+TXN-78690,Asia Pacific,Home,386.99,Exception
+TXN-78517,Asia Pacific,Home,430.67,Fulfilled
+TXN-89928,Latin America,Home,159.39,Fulfilled
+TXN-30807,Asia Pacific,Sports,889.11,Fulfilled
+TXN-57696,Asia Pacific,Home,444.08,Fulfilled
+TXN-58870,Asia Pacific,Electronics,417.91,Fulfilled
+TXN-47079,North America,Electronics,676.71,Fulfilled
+TXN-60779,Latin America,Home,469.93,Pending
+TXN-63578,Europe,Electronics,665.82,Exception
+TXN-54350,North America,Sports,108.37,Fulfilled
+TXN-98984,Asia Pacific,Electronics,823.04,Pending
+TXN-88366,North America,Sports,943.48,Fulfilled
+TXN-16863,Asia Pacific,Apparel,666.33,Fulfilled
+TXN-92691,Asia Pacific,Apparel,956.84,Pending
+TXN-94843,North America,Apparel,193.86,Fulfilled
+TXN-53863,Latin America,Apparel,503.55,Fulfilled
+TXN-18639,Asia Pacific,Electronics,621.72,Fulfilled
+TXN-53213,Latin America,Home,602.65,Fulfilled
+TXN-22387,Europe,Electronics,431.39,Fulfilled
+TXN-83133,Asia Pacific,Sports,371.18,Fulfilled
+TXN-98916,Latin America,Electronics,170.48,Exception
+TXN-60667,Latin America,Electronics,422.16,Fulfilled
+TXN-47243,Europe,Sports,204.53,Fulfilled
+TXN-43029,Latin America,Apparel,747.65,Fulfilled
+TXN-96057,Latin America,Apparel,248.39,Fulfilled
+TXN-88997,Europe,Apparel,105.64,Fulfilled
+TXN-29709,Asia Pacific,Home,574.75,Fulfilled
+TXN-53694,Latin America,Sports,615.47,Pending
+TXN-20682,Latin America,Sports,878.32,Pending
+TXN-86380,Latin America,Electronics,598.13,Pending
+TXN-96980,North America,Home,378.21,Pending
+TXN-28537,Europe,Apparel,812.86,Fulfilled
+TXN-55851,North America,Home,563.26,Pending
+TXN-50662,Europe,Sports,125.32,Fulfilled
+TXN-95990,Asia Pacific,Sports,587.56,Fulfilled
+TXN-96787,Asia Pacific,Electronics,912.62,Fulfilled
+TXN-61374,Latin America,Electronics,426.5,Fulfilled
+TXN-26901,Europe,Sports,331.51,Fulfilled
+TXN-87993,Asia Pacific,Apparel,186.3,Exception
+TXN-21104,Europe,Apparel,193.87,Fulfilled
+TXN-50577,Asia Pacific,Home,461.13,Fulfilled
+TXN-83259,North America,Sports,615.9,Fulfilled
+TXN-59372,Asia Pacific,Sports,126.58,Fulfilled
+TXN-94343,North America,Apparel,942.59,Fulfilled
+TXN-53054,Asia Pacific,Apparel,767.38,Fulfilled
+TXN-26750,Latin America,Sports,607.29,Fulfilled
+TXN-97833,North America,Electronics,837.02,Fulfilled
+TXN-99838,Asia Pacific,Sports,126.18,Fulfilled
+TXN-78995,Latin America,Sports,503,Fulfilled
+TXN-22249,North America,Apparel,648.59,Fulfilled
+TXN-94675,Latin America,Apparel,837.22,Fulfilled
+TXN-97878,Europe,Electronics,-99.99,Fulfilled
+TXN-65496,Europe,Electronics,313.22,Fulfilled
+TXN-76648,North America,Home,943.84,Fulfilled
+TXN-57425,Asia Pacific,Sports,168.13,Fulfilled
+TXN-12389,North America,Apparel,881.38,Fulfilled
+TXN-57526,Latin America,Electronics,-99.99,Fulfilled
+TXN-50483,Asia Pacific,Home,218.3,Fulfilled
+TXN-33627,Europe,Home,735.96,Fulfilled
+TXN-38074,Asia Pacific,Apparel,88.27,Pending
+TXN-54791,Europe,Apparel,435.15,Pending
+TXN-73736,Asia Pacific,Home,540.47,Fulfilled
+TXN-35166,Asia Pacific,Electronics,601.61,Fulfilled
+TXN-39693,Asia Pacific,Home,939.14,Fulfilled
+TXN-28030,Latin America,Sports,688.64,Exception
+TXN-30308,Latin America,Sports,507.21,Exception
+TXN-20114,North America,Apparel,819.19,Fulfilled
+TXN-48770,North America,Electronics,953.01,Pending
+TXN-23256,Europe,Electronics,70.96,Fulfilled
+TXN-76543,Latin America,Sports,983.4,Fulfilled
+TXN-80748,Europe,Home,131.83,Fulfilled
+TXN-79013,North America,Apparel,823.67,Fulfilled
+TXN-14947,Europe,Home,316.32,Pending
+TXN-96760,North America,Home,175.57,Fulfilled
+TXN-54140,Latin America,Home,467.86,Fulfilled
+TXN-91006,Asia Pacific,Electronics,661.76,Pending
+TXN-27176,Latin America,Sports,411.9,Pending
+TXN-88282,Europe,Electronics,101.84,Fulfilled
+TXN-59377,Europe,Sports,619.49,Fulfilled
+TXN-30218,Latin America,Apparel,907.28,Fulfilled
+TXN-31266,Latin America,Apparel,414.05,Fulfilled
+TXN-33703,North America,Home,255.52,Exception
+TXN-91885,Europe,Sports,470.45,Pending
+TXN-31697,Europe,Sports,95.94,Fulfilled
+TXN-67366,Latin America,Sports,829.46,Fulfilled
+TXN-15726,Asia Pacific,Home,835.02,Fulfilled
+TXN-63852,Europe,Home,608.6,Pending
+TXN-57749,Asia Pacific,Apparel,385.45,Fulfilled
+TXN-98652,Latin America,Electronics,809.79,Fulfilled
+TXN-41133,Latin America,Sports,576.95,Fulfilled
+TXN-68222,North America,Sports,834.64,Fulfilled
+TXN-90031,Europe,Electronics,649.89,Fulfilled
+TXN-47346,Asia Pacific,Sports,795.19,Fulfilled
+TXN-68841,North America,Home,618.63,Pending
+TXN-40671,Europe,Home,443.43,Pending
+TXN-79993,North America,Sports,960.05,Fulfilled
+TXN-41348,Latin America,Home,564.06,Fulfilled
+TXN-50562,Europe,Home,624.84,Fulfilled
+TXN-71474,North America,Sports,259.46,Fulfilled
+TXN-35430,North America,Apparel,644.37,Fulfilled
+TXN-58213,Asia Pacific,Electronics,593.03,Pending
+TXN-98907,North America,Home,225.6,Fulfilled
+TXN-84766,Europe,Apparel,106.61,Fulfilled
+TXN-67749,Europe,Home,624.14,Pending
+TXN-70513,Asia Pacific,Home,775.51,Exception
+TXN-46932,Europe,Electronics,547.23,Fulfilled
+TXN-60052,Latin America,Home,265.43,Fulfilled
+TXN-75916,Europe,Electronics,683.2,Fulfilled
+TXN-79135,Europe,Electronics,126.1,Fulfilled
+TXN-64874,North America,Electronics,469.74,Fulfilled
+TXN-31241,North America,Apparel,205.2,Fulfilled
+TXN-36174,Europe,Sports,225.24,Exception
+TXN-89254,Asia Pacific,Apparel,242.18,Fulfilled
+TXN-28140,North America,Sports,417.37,Fulfilled
+TXN-42768,Asia Pacific,Sports,-99.99,Fulfilled
+TXN-16839,Europe,Electronics,427.9,Fulfilled
+TXN-94040,Europe,Home,536.12,Pending
+TXN-72991,Latin America,Electronics,509.13,Fulfilled
+TXN-58655,North America,Home,413.64,Fulfilled
+TXN-82684,Europe,Sports,847.19,Fulfilled
+TXN-23446,Latin America,Electronics,188.06,Fulfilled
+TXN-77621,North America,Home,530.41,Fulfilled
+TXN-26341,Europe,Apparel,108.94,Fulfilled
+TXN-47363,Europe,Home,117.6,Fulfilled
+TXN-20993,North America,Electronics,595.17,Fulfilled
+TXN-31012,North America,Apparel,587.72,Fulfilled
+TXN-45755,North America,Home,884.13,Pending
+TXN-68893,Europe,Home,579.98,Pending
+TXN-77286,Europe,Home,961.8,Fulfilled
+TXN-29313,Latin America,Home,96.26,Fulfilled
+TXN-67340,Asia Pacific,Home,143.11,Fulfilled
+TXN-22021,North America,Apparel,91.86,Fulfilled
+TXN-39102,Europe,Sports,226.01,Fulfilled
+TXN-69130,Europe,Apparel,564.21,Pending
+TXN-55820,North America,Apparel,663.29,Pending
+TXN-13495,Asia Pacific,Apparel,93.31,Fulfilled
+TXN-64381,North America,Sports,948.67,Fulfilled
+TXN-16980,Asia Pacific,Electronics,850.06,Pending
+TXN-61964,Europe,Sports,331.78,Pending
+TXN-75799,Asia Pacific,Apparel,123.33,Fulfilled
+TXN-59015,Latin America,Home,211.39,Fulfilled
+TXN-40903,Europe,Home,170.6,Fulfilled
+TXN-60615,Latin America,Apparel,167.12,Fulfilled
+TXN-20696,North America,Home,-99.99,Fulfilled
+TXN-59140,North America,Apparel,283.56,Fulfilled
+TXN-39430,North America,Home,390.23,Fulfilled
+TXN-13694,Asia Pacific,Sports,990.03,Fulfilled
+TXN-51770,Europe,Electronics,700.1,Fulfilled
+TXN-22987,North America,Electronics,951.53,Fulfilled
+TXN-95191,North America,Sports,185.43,Pending
+TXN-53947,Europe,Sports,413.03,Pending
+TXN-29142,North America,Apparel,577,Fulfilled
+TXN-28035,Latin America,Apparel,122.92,Fulfilled
+TXN-15020,Europe,Apparel,53.98,Exception
+TXN-47601,Europe,Home,686.91,Fulfilled
+TXN-71925,Europe,Apparel,659.73,Fulfilled
+TXN-28191,Latin America,Sports,440.25,Fulfilled
+TXN-71487,Europe,Electronics,515.16,Fulfilled
+TXN-68799,Latin America,Home,444.67,Fulfilled
+TXN-90654,Europe,Apparel,72.8,Pending
+TXN-10688,Asia Pacific,Home,368.6,Fulfilled
+TXN-20384,North America,Home,218.23,Fulfilled
+TXN-12490,Asia Pacific,Apparel,143.5,Pending
+TXN-43544,North America,Home,958.88,Fulfilled
+TXN-38266,Latin America,Electronics,619.39,Fulfilled
+TXN-29597,Asia Pacific,Sports,742.22,Fulfilled
+TXN-81932,Europe,Sports,349.6,Fulfilled
+TXN-89807,North America,Electronics,423.49,Fulfilled
+TXN-79176,North America,Home,275.08,Fulfilled
+TXN-65476,Asia Pacific,Apparel,142.12,Fulfilled
+TXN-24573,Latin America,Home,220.08,Fulfilled
+TXN-47762,Asia Pacific,Electronics,807.64,Fulfilled
+TXN-41147,Latin America,Home,693.67,Fulfilled
+TXN-49472,Latin America,Sports,569.58,Fulfilled
+TXN-25970,North America,Home,501.34,Fulfilled
+TXN-16258,Asia Pacific,Electronics,926.31,Fulfilled
+TXN-41252,Asia Pacific,Sports,119.1,Pending
+TXN-65027,Latin America,Home,316.57,Fulfilled
+TXN-93748,Asia Pacific,Home,382.44,Fulfilled
+TXN-91633,Europe,Sports,793.3,Fulfilled
+TXN-69914,Europe,Apparel,992.89,Fulfilled
+TXN-18232,Asia Pacific,Sports,278.64,Fulfilled
+TXN-24530,Asia Pacific,Apparel,880.59,Pending
+TXN-75513,Latin America,Electronics,839.09,Pending
+TXN-88215,Europe,Electronics,263.42,Fulfilled
+TXN-80261,Europe,Sports,429.37,Fulfilled
+TXN-12154,North America,Sports,439.19,Fulfilled
+TXN-92831,Latin America,Electronics,979.31,Fulfilled
+TXN-77551,North America,Apparel,221.85,Fulfilled
+TXN-85372,Europe,Electronics,809.2,Fulfilled
+TXN-41711,Latin America,Sports,367.48,Pending
+TXN-28818,Asia Pacific,Electronics,744.33,Fulfilled
+TXN-48177,Latin America,Sports,449.01,Fulfilled
+TXN-66261,Asia Pacific,Sports,599.44,Fulfilled
+TXN-10205,Asia Pacific,Electronics,840.98,Fulfilled
+TXN-90584,Latin America,Apparel,813.96,Fulfilled
+TXN-56244,Asia Pacific,Home,873.1,Pending
+TXN-41531,North America,Electronics,106.64,Fulfilled
+TXN-84798,Europe,Home,707.45,Fulfilled
+TXN-64600,Asia Pacific,Electronics,182.99,Fulfilled
+TXN-34551,North America,Home,445.03,Fulfilled
+TXN-97080,Asia Pacific,Apparel,571.16,Exception
+TXN-97584,Europe,Apparel,432.6,Fulfilled
+TXN-21221,North America,Electronics,543.63,Fulfilled
+TXN-78614,Europe,Sports,996.7,Exception
+TXN-57265,Europe,Home,178.46,Fulfilled
+TXN-18870,North America,Sports,691.68,Fulfilled
+TXN-78951,North America,Sports,426.2,Fulfilled
+TXN-81313,North America,Sports,176.36,Pending
+TXN-76496,Latin America,Apparel,200.8,Fulfilled
+TXN-76535,North America,Electronics,951.81,Fulfilled
+TXN-82633,North America,Electronics,885.62,Fulfilled
+TXN-12665,North America,Apparel,911.69,Fulfilled
+TXN-61177,North America,Apparel,991.96,Fulfilled
+TXN-71621,Asia Pacific,Electronics,247.9,Fulfilled
+TXN-15706,Latin America,Sports,-99.99,Fulfilled
+TXN-93318,Europe,Home,685.76,Fulfilled
+TXN-60709,North America,Home,509.61,Fulfilled
+TXN-58929,Asia Pacific,Home,447.47,Fulfilled
+TXN-43246,Asia Pacific,Sports,389.92,Pending
+TXN-12128,Asia Pacific,Electronics,614.09,Fulfilled
+TXN-56805,Europe,Apparel,596.81,Fulfilled
+TXN-18855,North America,Electronics,203.38,Fulfilled
+TXN-55193,Latin America,Sports,498.15,Fulfilled
+TXN-41604,Latin America,Apparel,575.8,Pending
+TXN-96127,Asia Pacific,Sports,591.77,Pending
+TXN-92346,Europe,Home,249.6,Pending
+TXN-23587,Europe,Home,755.16,Fulfilled
+TXN-86271,Europe,Sports,73.94,Fulfilled
+TXN-53583,Latin America,Apparel,387.09,Fulfilled
+TXN-27486,Asia Pacific,Apparel,791.2,Fulfilled
+TXN-15811,North America,Electronics,585.7,Fulfilled
+TXN-56176,Latin America,Home,298.1,Pending
+TXN-81567,Asia Pacific,Electronics,710.21,Fulfilled
+TXN-54374,Asia Pacific,Electronics,589.02,Fulfilled
+TXN-94252,North America,Sports,806.43,Fulfilled
+TXN-32949,North America,Sports,748.27,Pending
+TXN-99742,North America,Electronics,629.6,Fulfilled
+TXN-70899,Europe,Home,513.77,Fulfilled
+TXN-72722,North America,Sports,176.52,Pending
+TXN-92802,Asia Pacific,Electronics,298.27,Fulfilled
+TXN-33891,North America,Electronics,448.14,Fulfilled
+TXN-27675,Asia Pacific,Electronics,619.33,Fulfilled
+TXN-18270,Latin America,Electronics,538.02,Fulfilled
+TXN-69988,Europe,Electronics,323.78,Pending
+TXN-14847,Latin America,Electronics,56.14,Fulfilled
+TXN-48462,Latin America,Sports,521.43,Fulfilled
+TXN-36422,Asia Pacific,Home,321.34,Fulfilled
+TXN-15741,Latin America,Electronics,747.88,Fulfilled
+TXN-36144,Asia Pacific,Apparel,72.75,Fulfilled
+TXN-15492,North America,Sports,605.59,Fulfilled
+TXN-51365,North America,Sports,944.4,Fulfilled
+TXN-50642,Asia Pacific,Electronics,215.69,Fulfilled
+TXN-77552,North America,Sports,498.07,Pending
+TXN-62196,Europe,Electronics,136.85,Fulfilled
+TXN-81176,Latin America,Home,644.4,Fulfilled
+TXN-72049,Europe,Home,573.01,Fulfilled
+TXN-43202,Latin America,Sports,437,Pending
+TXN-14799,North America,Sports,545.31,Fulfilled
+TXN-94790,Europe,Apparel,901.75,Fulfilled
+TXN-35048,North America,Sports,236.48,Fulfilled
+TXN-47501,Latin America,Apparel,71.44,Fulfilled
+TXN-56789,Asia Pacific,Home,868.58,Fulfilled
+TXN-16265,Asia Pacific,Home,598.26,Pending
+TXN-95948,Europe,Electronics,896.13,Exception
+TXN-53506,North America,Home,617.1,Fulfilled
+TXN-45811,North America,Apparel,819.65,Fulfilled
+TXN-26315,Europe,Sports,458.19,Fulfilled
+TXN-58237,Asia Pacific,Electronics,762.37,Fulfilled
+TXN-67272,Latin America,Apparel,917.39,Exception
+TXN-62431,Europe,Sports,593.52,Fulfilled
+TXN-67637,Latin America,Electronics,221.75,Fulfilled
+TXN-60678,Asia Pacific,Home,305.36,Fulfilled
+TXN-54438,North America,Apparel,238.71,Fulfilled
+TXN-34486,Asia Pacific,Sports,284.51,Fulfilled
+TXN-75038,Europe,Electronics,341.09,Fulfilled
+TXN-75211,North America,Electronics,577.38,Fulfilled
+TXN-58148,Europe,Home,608.59,Pending
+TXN-78062,Europe,Sports,455.17,Fulfilled
+TXN-44959,Asia Pacific,Home,634.65,Fulfilled
+TXN-20828,Europe,Home,127.5,Fulfilled
+TXN-65640,Asia Pacific,Sports,133.4,Fulfilled
+TXN-20345,North America,Sports,213.24,Fulfilled
+TXN-66440,Asia Pacific,Sports,542.17,Fulfilled
+TXN-88964,North America,Apparel,253.29,Fulfilled
+TXN-33652,Asia Pacific,Sports,319.12,Fulfilled
+TXN-81496,Latin America,Electronics,430.3,Pending
+TXN-48504,Latin America,Home,821.27,Fulfilled
+TXN-52101,Europe,Apparel,63.17,Fulfilled
+TXN-23447,Asia Pacific,Sports,666.91,Fulfilled
+TXN-20494,Asia Pacific,Apparel,685.43,Fulfilled
+TXN-52981,North America,Sports,808.72,Fulfilled
+TXN-96628,Europe,Apparel,-99.99,Pending
+TXN-48750,Asia Pacific,Home,69.13,Fulfilled
+TXN-50173,Europe,Home,196.09,Pending
+TXN-68447,Latin America,Electronics,891.86,Fulfilled
+TXN-88986,Asia Pacific,Electronics,485.59,Fulfilled
+TXN-65851,Asia Pacific,Sports,586.36,Fulfilled
+TXN-31842,Europe,Home,679.88,Pending
+TXN-68183,Asia Pacific,Apparel,695.11,Fulfilled
+TXN-56077,Europe,Apparel,935.15,Pending
+TXN-68606,Asia Pacific,Apparel,997.1,Pending
+TXN-15551,North America,Electronics,734.15,Pending
+TXN-56210,Europe,Apparel,322.86,Fulfilled
+TXN-90589,Asia Pacific,Electronics,885.76,Fulfilled
+TXN-67008,Latin America,Electronics,96.76,Fulfilled
+TXN-45986,Asia Pacific,Sports,269.53,Fulfilled
+TXN-93816,Latin America,Apparel,902.52,Fulfilled
+TXN-17518,Latin America,Apparel,293.38,Fulfilled
+TXN-19835,North America,Home,259.62,Fulfilled
+TXN-97973,Europe,Sports,181.22,Fulfilled
+TXN-93560,Asia Pacific,Home,866.16,Fulfilled
+TXN-63242,North America,Sports,525.06,Fulfilled
+TXN-57619,Asia Pacific,Apparel,691.15,Fulfilled
+TXN-77251,Latin America,Electronics,277.11,Fulfilled
+TXN-99051,Europe,Electronics,770.14,Fulfilled
+TXN-30969,Asia Pacific,Electronics,-99.99,Fulfilled
+TXN-14081,Asia Pacific,Electronics,346.97,Fulfilled
+TXN-28714,Latin America,Electronics,440.15,Fulfilled
+TXN-89635,Asia Pacific,Home,-99.99,Fulfilled
+TXN-98878,Asia Pacific,Sports,977.73,Fulfilled
+TXN-67432,Latin America,Apparel,663.32,Fulfilled
+TXN-14561,North America,Home,937.82,Fulfilled
+TXN-26545,Latin America,Sports,338.22,Fulfilled
+TXN-18812,North America,Electronics,792.8,Fulfilled
+TXN-40932,Europe,Sports,777.57,Fulfilled
+TXN-94562,North America,Sports,707.07,Fulfilled
+TXN-58015,North America,Electronics,967.36,Fulfilled
+TXN-57467,Europe,Electronics,423.88,Fulfilled
+TXN-60181,North America,Electronics,174.18,Fulfilled
+TXN-84349,Latin America,Apparel,688.12,Fulfilled
+TXN-14244,North America,Electronics,742.84,Fulfilled
+TXN-89310,Europe,Apparel,596.31,Fulfilled
+TXN-30111,Latin America,Electronics,246.48,Pending
+TXN-99006,Europe,Apparel,529.23,Fulfilled
+TXN-68972,Europe,Sports,346.58,Fulfilled
+TXN-58623,Asia Pacific,Home,456.09,Fulfilled
+TXN-58760,Asia Pacific,Sports,662.96,Fulfilled
+TXN-68188,Europe,Sports,757.95,Pending
+TXN-20077,Europe,Electronics,270.61,Fulfilled
+TXN-85225,Europe,Apparel,435.06,Fulfilled
+TXN-28047,Asia Pacific,Home,305.7,Pending
+TXN-79397,Asia Pacific,Electronics,238.7,Fulfilled
+TXN-58096,North America,Electronics,794.22,Fulfilled
+TXN-62171,North America,Electronics,913.79,Exception
+TXN-51207,Europe,Sports,401.72,Fulfilled
+TXN-95139,Latin America,Apparel,763.71,Fulfilled
+TXN-46528,Latin America,Apparel,902.15,Fulfilled
+TXN-42717,Asia Pacific,Home,-99.99,Fulfilled
+TXN-24869,Asia Pacific,Apparel,223.67,Fulfilled
+TXN-13396,Asia Pacific,Apparel,958.48,Pending
+TXN-34385,Europe,Electronics,407.84,Fulfilled
+TXN-75410,Latin America,Electronics,372.28,Fulfilled
+TXN-77861,North America,Sports,109.31,Pending
+TXN-60723,Europe,Electronics,511.86,Fulfilled
+TXN-83619,North America,Electronics,153.56,Fulfilled
+TXN-25435,North America,Electronics,286.11,Fulfilled
+TXN-44311,Europe,Electronics,351.1,Pending
+TXN-44116,North America,Sports,818.39,Pending
+TXN-68493,Latin America,Electronics,881.71,Fulfilled
+TXN-38124,North America,Home,337.34,Fulfilled
+TXN-90199,Latin America,Home,865.76,Fulfilled
+TXN-47431,Latin America,Home,864.37,Pending
+TXN-74382,Latin America,Home,776.42,Fulfilled
+TXN-36237,Asia Pacific,Electronics,189.36,Fulfilled
+TXN-26074,North America,Home,705.81,Pending
+TXN-27790,Europe,Electronics,947.77,Fulfilled
+TXN-19706,Europe,Sports,698.41,Fulfilled
+TXN-69250,North America,Home,365.04,Fulfilled
+TXN-32630,Asia Pacific,Apparel,525.55,Fulfilled
+TXN-68341,Asia Pacific,Home,663.44,Fulfilled
+TXN-21506,Latin America,Home,535.04,Pending
+TXN-99381,North America,Electronics,163.96,Fulfilled
+TXN-51889,North America,Home,346.46,Fulfilled
+TXN-97535,Europe,Apparel,812.28,Fulfilled
+TXN-55537,North America,Electronics,868.35,Fulfilled
+TXN-18511,Asia Pacific,Electronics,180.44,Fulfilled
+TXN-82089,North America,Sports,954.77,Fulfilled
+TXN-81063,Europe,Sports,362.38,Pending
+TXN-48058,Latin America,Home,679.2,Fulfilled
+TXN-49315,Europe,Sports,764.23,Fulfilled
+TXN-30644,Europe,Sports,821.35,Fulfilled
+TXN-93584,Latin America,Sports,948.46,Pending
+TXN-32818,Europe,Electronics,347.27,Fulfilled
+TXN-57381,Europe,Electronics,865.58,Fulfilled
+TXN-76683,North America,Electronics,175.1,Fulfilled
+TXN-39391,North America,Sports,719.79,Pending
+TXN-25907,Latin America,Electronics,754.88,Fulfilled
+TXN-36342,North America,Sports,693.84,Fulfilled
+TXN-28202,North America,Electronics,289.7,Fulfilled
+TXN-41029,Europe,Electronics,879.39,Fulfilled
+TXN-74752,Asia Pacific,Apparel,210.42,Fulfilled
+TXN-13445,North America,Home,100.95,Fulfilled
+TXN-57303,Asia Pacific,Sports,731.59,Fulfilled
+TXN-82616,North America,Apparel,501.7,Exception
+TXN-85009,North America,Electronics,856.64,Pending
+TXN-58353,Latin America,Sports,414.23,Fulfilled
+TXN-71263,Latin America,Electronics,209.86,Pending
+TXN-82305,Latin America,Home,844.62,Fulfilled
+TXN-27009,Asia Pacific,Apparel,571.46,Fulfilled
+TXN-90209,Europe,Home,229.74,Fulfilled
+TXN-21300,North America,Apparel,734.36,Fulfilled
+TXN-18617,North America,Electronics,535.56,Fulfilled
+TXN-50539,North America,Home,624.1,Fulfilled
+TXN-62187,Asia Pacific,Home,487.85,Fulfilled
+TXN-72739,Latin America,Electronics,837.27,Fulfilled
+TXN-78903,Europe,Home,838.08,Fulfilled
+TXN-63843,Asia Pacific,Sports,723.92,Fulfilled
+TXN-63665,Latin America,Apparel,150.13,Pending
+TXN-85353,Asia Pacific,Apparel,846.91,Fulfilled
+TXN-19666,Europe,Apparel,687.46,Fulfilled
+TXN-26426,Latin America,Sports,712.17,Fulfilled
+TXN-51553,Asia Pacific,Apparel,394.83,Fulfilled
+TXN-94192,Europe,Electronics,885.32,Pending
+TXN-19720,North America,Home,739.1,Fulfilled
+TXN-68979,Europe,Sports,156.96,Fulfilled
+TXN-71057,North America,Apparel,437.39,Fulfilled
+TXN-99143,Asia Pacific,Electronics,892.06,Fulfilled
+TXN-77811,Latin America,Home,94.84,Exception
+TXN-55156,Latin America,Home,963.35,Fulfilled
+TXN-26821,Asia Pacific,Sports,695.2,Fulfilled
+TXN-82260,Latin America,Sports,649.81,Fulfilled
+TXN-93859,Latin America,Sports,307.03,Fulfilled
+TXN-87042,North America,Electronics,286.35,Fulfilled
+TXN-33850,Asia Pacific,Electronics,944.96,Fulfilled
+TXN-26912,Europe,Sports,333.36,Fulfilled
+TXN-66704,North America,Apparel,786.73,Fulfilled
+TXN-75911,Asia Pacific,Home,423.47,Pending
+TXN-17263,North America,Home,182.29,Fulfilled
+TXN-26274,Europe,Electronics,60.18,Fulfilled
+TXN-77908,Europe,Home,567.04,Fulfilled
+TXN-30056,Asia Pacific,Apparel,976.99,Fulfilled
+TXN-49862,Europe,Home,400.68,Fulfilled
+TXN-31581,North America,Electronics,389.33,Fulfilled
+TXN-31229,Europe,Electronics,376.89,Fulfilled
+TXN-52291,North America,Apparel,544.52,Fulfilled
+TXN-39552,North America,Apparel,468.63,Pending
+TXN-55353,Europe,Home,885.92,Fulfilled
+TXN-78012,Asia Pacific,Home,530.24,Fulfilled
+TXN-47230,Latin America,Electronics,532.37,Fulfilled
+TXN-20336,Europe,Apparel,181.45,Pending
+TXN-42847,North America,Apparel,983.6,Pending
+TXN-35729,North America,Apparel,287.47,Fulfilled
+TXN-93238,Europe,Home,119.7,Fulfilled
+TXN-82199,Asia Pacific,Apparel,679.99,Fulfilled
+TXN-45972,Asia Pacific,Electronics,615.6,Fulfilled
+TXN-26406,North America,Electronics,444.39,Pending
+TXN-91922,North America,Home,451.08,Fulfilled
+TXN-49691,Asia Pacific,Sports,795.81,Fulfilled
+TXN-90534,Latin America,Home,235.93,Fulfilled
+TXN-79924,Europe,Sports,829.24,Fulfilled
+TXN-22245,North America,Apparel,666.31,Fulfilled
+TXN-75873,North America,Home,448.02,Fulfilled
+TXN-94015,Asia Pacific,Electronics,485.13,Fulfilled
+TXN-32103,Europe,Apparel,293.81,Fulfilled
+TXN-87569,Asia Pacific,Electronics,764.51,Fulfilled
+TXN-86106,Europe,Apparel,537.23,Fulfilled
+TXN-30210,Europe,Home,354.81,Fulfilled
+TXN-32439,Europe,Sports,616.25,Fulfilled
+TXN-96341,North America,Apparel,995.95,Fulfilled
+TXN-91851,Latin America,Sports,463.5,Pending
+TXN-89316,Asia Pacific,Apparel,924.66,Pending
+TXN-54252,Latin America,Electronics,377.77,Pending
+TXN-83874,Asia Pacific,Electronics,102,Fulfilled
+TXN-15399,Europe,Apparel,244.03,Fulfilled
+TXN-13718,North America,Sports,447.76,Fulfilled
+TXN-20646,Latin America,Home,258.65,Pending
+TXN-15958,North America,Home,50.22,Exception
+TXN-94076,Asia Pacific,Electronics,919.25,Pending
+TXN-85598,North America,Home,851.69,Fulfilled
+TXN-44688,North America,Electronics,755.18,Pending
+TXN-95344,Latin America,Home,209.42,Fulfilled
+TXN-37631,Europe,Apparel,164.35,Fulfilled
+TXN-84991,North America,Electronics,114.22,Fulfilled
+TXN-64602,Europe,Electronics,737.83,Fulfilled
+TXN-91016,Asia Pacific,Apparel,932.37,Fulfilled
+TXN-93753,North America,Electronics,459.01,Fulfilled
+TXN-13969,Latin America,Home,163.18,Fulfilled
+TXN-75278,Asia Pacific,Home,536.77,Fulfilled
+TXN-92203,Asia Pacific,Electronics,381.39,Pending
+TXN-81509,Latin America,Home,406.08,Fulfilled
+TXN-47967,North America,Sports,640.26,Fulfilled
+TXN-94136,North America,Electronics,732.78,Pending
+TXN-49596,Asia Pacific,Apparel,155.07,Pending
+TXN-73300,North America,Sports,83.81,Fulfilled
+TXN-42096,Europe,Electronics,994.61,Fulfilled
+TXN-99783,Latin America,Apparel,271.09,Fulfilled
+TXN-63227,Europe,Home,101.14,Fulfilled
+TXN-48985,North America,Apparel,230.38,Fulfilled
+TXN-69446,Asia Pacific,Sports,87.01,Pending
+TXN-19564,Latin America,Home,422.22,Fulfilled
+TXN-17852,North America,Electronics,812.28,Pending
+TXN-30719,North America,Home,374.18,Pending
+TXN-67619,Asia Pacific,Electronics,471.97,Pending
+TXN-64476,Asia Pacific,Electronics,691.81,Fulfilled
+TXN-73471,Europe,Apparel,533.45,Pending
+TXN-70875,Latin America,Apparel,868.37,Fulfilled
+TXN-36741,Latin America,Apparel,872.73,Fulfilled
+TXN-54589,Asia Pacific,Sports,59.42,Fulfilled
+TXN-89516,Europe,Sports,789.14,Fulfilled
+TXN-28830,Latin America,Apparel,487.7,Fulfilled
+TXN-50970,Asia Pacific,Sports,989.4,Fulfilled
+TXN-51853,North America,Home,509.07,Fulfilled
+TXN-55268,Latin America,Home,987.55,Fulfilled
+TXN-62260,Europe,Sports,766.84,Fulfilled
+TXN-27139,Europe,Sports,286.17,Fulfilled
+TXN-58567,Europe,Home,561.48,Pending
+TXN-77499,North America,Electronics,992.53,Fulfilled
+TXN-83616,Latin America,Home,864.65,Fulfilled
+TXN-23917,Latin America,Home,142.5,Fulfilled
+TXN-51827,North America,Sports,721.05,Fulfilled
+TXN-41685,Latin America,Home,378.3,Fulfilled
+TXN-71141,North America,Sports,56.63,Fulfilled
+TXN-26059,North America,Sports,433.31,Exception
+TXN-45058,North America,Apparel,273.02,Fulfilled
+TXN-68929,Europe,Home,827.93,Fulfilled
+TXN-42495,Latin America,Electronics,370.46,Fulfilled
+TXN-28465,North America,Apparel,836.15,Pending
+TXN-22689,Latin America,Sports,50.57,Fulfilled
+TXN-16632,Europe,Sports,342.43,Fulfilled
+TXN-48038,North America,Electronics,279.11,Fulfilled
+TXN-60351,Asia Pacific,Sports,271.89,Fulfilled
+TXN-90658,Europe,Home,114.78,Fulfilled
+TXN-64805,Asia Pacific,Apparel,227.77,Fulfilled
+TXN-42541,Latin America,Sports,577.77,Fulfilled
+TXN-30932,Latin America,Sports,326.79,Fulfilled
+TXN-52917,Europe,Electronics,446.53,Fulfilled
+TXN-85718,Latin America,Home,408.02,Fulfilled
+TXN-50988,Asia Pacific,Sports,882.11,Fulfilled
+TXN-34881,North America,Electronics,910.03,Fulfilled
+TXN-30885,North America,Sports,518.31,Pending
+TXN-75308,North America,Electronics,363.65,Pending
+TXN-77466,Europe,Electronics,151.46,Fulfilled
+TXN-71186,Latin America,Home,955.73,Fulfilled
+TXN-75373,Asia Pacific,Sports,107.22,Fulfilled
+TXN-50441,Latin America,Home,332.77,Fulfilled
+TXN-75191,Latin America,Electronics,333.16,Fulfilled
+TXN-13037,Latin America,Apparel,354.38,Exception
+TXN-21802,North America,Sports,206.07,Fulfilled
+TXN-61543,Asia Pacific,Apparel,794,Fulfilled
+TXN-76249,Asia Pacific,Sports,166.37,Fulfilled
+TXN-69930,Latin America,Home,-99.99,Fulfilled
+TXN-41552,North America,Home,167.65,Fulfilled
+TXN-38199,North America,Home,-99.99,Fulfilled
+TXN-86460,Asia Pacific,Home,913.96,Fulfilled
+TXN-56254,North America,Home,230.62,Pending
+TXN-16377,North America,Apparel,830.19,Fulfilled
+TXN-16624,North America,Home,567.4,Pending
+TXN-46877,Europe,Electronics,123.96,Pending
+TXN-74866,Latin America,Electronics,957.68,Fulfilled
+TXN-88317,Asia Pacific,Apparel,284.61,Fulfilled
+TXN-95755,Asia Pacific,Sports,866.66,Fulfilled
+TXN-98148,Europe,Electronics,210.37,Exception
+TXN-71680,Latin America,Sports,861.25,Fulfilled
+TXN-47453,Asia Pacific,Apparel,62.57,Fulfilled
+TXN-80345,North America,Sports,536.19,Fulfilled
+TXN-11071,Asia Pacific,Sports,780.97,Fulfilled
+TXN-24089,North America,Sports,938.06,Exception
+TXN-66482,Europe,Sports,913.74,Fulfilled
+TXN-27555,North America,Apparel,828.64,Fulfilled
+TXN-44664,Asia Pacific,Electronics,893.78,Fulfilled
+TXN-57943,Asia Pacific,Home,239.26,Pending
+TXN-62855,Asia Pacific,Sports,319.98,Fulfilled
+TXN-57964,Europe,Electronics,324.52,Fulfilled
+TXN-15930,Europe,Electronics,408.2,Fulfilled
+TXN-62505,Latin America,Apparel,423.65,Fulfilled
+TXN-16705,Asia Pacific,Electronics,567.33,Fulfilled
+TXN-84747,North America,Apparel,201.89,Fulfilled
+TXN-83638,Europe,Sports,706.68,Fulfilled
+TXN-35513,Asia Pacific,Sports,209.19,Fulfilled
+TXN-57516,Asia Pacific,Home,344.79,Fulfilled
+TXN-82512,Europe,Home,528.18,Fulfilled
+TXN-47827,Latin America,Home,806.62,Fulfilled
+TXN-19637,Europe,Electronics,752.5,Pending
+TXN-60639,Europe,Sports,663.26,Pending
+TXN-76093,North America,Apparel,197.98,Fulfilled
+TXN-69028,North America,Home,569.69,Fulfilled
+TXN-82070,Latin America,Apparel,133.07,Fulfilled
+TXN-46663,Asia Pacific,Apparel,408.5,Fulfilled
+TXN-91689,Europe,Home,442.84,Fulfilled
+TXN-99181,Latin America,Sports,87.82,Fulfilled
+TXN-90090,North America,Home,310.29,Fulfilled
+TXN-25572,Europe,Apparel,957.87,Pending
+TXN-26864,Asia Pacific,Home,955.95,Fulfilled
+TXN-22672,North America,Apparel,384.71,Fulfilled
+TXN-61629,North America,Apparel,90.95,Fulfilled
+TXN-58915,North America,Home,220.14,Fulfilled
+TXN-54444,Latin America,Electronics,422.61,Fulfilled
+TXN-83116,Asia Pacific,Home,950.39,Fulfilled
+TXN-57920,Europe,Electronics,184.14,Fulfilled
+TXN-28909,Latin America,Apparel,775.34,Fulfilled
+TXN-36090,Latin America,Apparel,153.25,Pending
+TXN-88966,Latin America,Electronics,982.19,Fulfilled
+TXN-76731,North America,Apparel,412.54,Fulfilled
+TXN-62610,Asia Pacific,Electronics,786.47,Fulfilled
+TXN-75546,Latin America,Electronics,375.46,Fulfilled
+TXN-15276,Europe,Apparel,646.29,Fulfilled
+TXN-15938,Asia Pacific,Sports,232.42,Fulfilled
+TXN-15100,Europe,Electronics,188.72,Exception
+TXN-27961,Asia Pacific,Home,941.16,Pending
+TXN-53652,Europe,Home,921.76,Fulfilled
+TXN-72094,North America,Apparel,893.1,Pending
+TXN-78069,Latin America,Sports,644.16,Fulfilled
+TXN-69898,Europe,Apparel,817.85,Fulfilled
+TXN-29521,Asia Pacific,Sports,115.59,Fulfilled
+TXN-89463,Latin America,Electronics,368.05,Pending
+TXN-77568,Latin America,Electronics,348.02,Fulfilled
+TXN-28321,Asia Pacific,Electronics,653.86,Fulfilled
+TXN-52987,Europe,Electronics,388.16,Fulfilled
+TXN-90356,North America,Home,191.08,Fulfilled
+TXN-51750,North America,Home,616.64,Fulfilled
+TXN-31299,Europe,Apparel,823.66,Pending
+TXN-61505,Latin America,Sports,413.02,Fulfilled
+TXN-90805,Latin America,Electronics,175.66,Fulfilled
+TXN-49221,Latin America,Electronics,236.85,Fulfilled
+TXN-87820,Latin America,Sports,275.61,Fulfilled
+TXN-54089,Europe,Sports,334.9,Fulfilled
+TXN-76494,Latin America,Apparel,660.66,Fulfilled
+TXN-76809,Asia Pacific,Sports,620.9,Fulfilled
+TXN-79774,Latin America,Electronics,711.28,Fulfilled
+TXN-74205,North America,Electronics,394.38,Fulfilled
+TXN-83783,Latin America,Electronics,832.8,Fulfilled
+TXN-49294,Europe,Electronics,243.88,Fulfilled
+TXN-72245,North America,Electronics,495.59,Fulfilled
+TXN-12180,Europe,Apparel,810.89,Exception
+TXN-58281,Europe,Electronics,221.15,Fulfilled
+TXN-53416,North America,Apparel,154.37,Fulfilled
+TXN-98317,Europe,Electronics,889.5,Fulfilled
+TXN-24366,Europe,Home,375.78,Fulfilled
+TXN-64596,Latin America,Home,699.68,Exception
+TXN-86507,Asia Pacific,Home,74.08,Fulfilled
+TXN-50327,Europe,Home,705.54,Fulfilled
+TXN-92478,Europe,Apparel,350.3,Fulfilled
+TXN-13492,Europe,Apparel,102.95,Fulfilled
+TXN-88238,Latin America,Sports,629.32,Pending
+TXN-72205,Asia Pacific,Electronics,278.76,Fulfilled
+TXN-44803,North America,Home,417.47,Fulfilled
+TXN-95929,Latin America,Apparel,126.55,Fulfilled
+TXN-85821,Latin America,Electronics,189.81,Fulfilled
+TXN-85711,Asia Pacific,Electronics,333.08,Pending
+TXN-39824,Asia Pacific,Apparel,135.27,Fulfilled
+TXN-16731,Latin America,Home,915.28,Fulfilled
+TXN-86483,North America,Sports,55.74,Fulfilled
+TXN-72973,Latin America,Electronics,509.67,Fulfilled
+TXN-32349,Asia Pacific,Sports,167.09,Fulfilled
+TXN-78712,North America,Home,342.3,Fulfilled
+TXN-92447,Asia Pacific,Home,929.76,Fulfilled
+TXN-91230,North America,Sports,203.61,Fulfilled
+TXN-59832,Europe,Home,967.54,Fulfilled
+TXN-29369,Asia Pacific,Electronics,245.5,Exception
+TXN-99224,Asia Pacific,Sports,754.49,Fulfilled
+TXN-41745,Latin America,Home,569.34,Fulfilled
+TXN-14138,Asia Pacific,Sports,890.25,Fulfilled
+TXN-85047,Asia Pacific,Electronics,576.29,Fulfilled
+TXN-24404,Europe,Home,557.83,Fulfilled
+TXN-35006,Asia Pacific,Electronics,235.69,Pending
+TXN-12482,Europe,Home,207.92,Fulfilled
+TXN-67807,Europe,Apparel,920.66,Fulfilled
+TXN-51116,Europe,Home,361.45,Fulfilled
+TXN-64890,Europe,Sports,403.48,Fulfilled
+TXN-29848,North America,Home,771.83,Fulfilled
+TXN-64127,Latin America,Electronics,371.88,Fulfilled
+TXN-36724,North America,Electronics,954.46,Fulfilled
+TXN-63788,Asia Pacific,Home,751.03,Fulfilled
+TXN-75774,North America,Sports,617.56,Fulfilled
+TXN-90147,North America,Apparel,886.85,Fulfilled
+TXN-71814,Asia Pacific,Sports,97.13,Fulfilled
+TXN-18163,Asia Pacific,Apparel,294.21,Fulfilled
+TXN-28098,Asia Pacific,Electronics,491.78,Fulfilled
+TXN-77984,North America,Sports,265.63,Fulfilled
+TXN-37176,North America,Apparel,756.71,Fulfilled
+TXN-83516,Asia Pacific,Home,923.25,Fulfilled
+TXN-52604,Latin America,Electronics,452.58,Fulfilled
+TXN-96799,Latin America,Home,375.03,Fulfilled
+TXN-72701,Europe,Electronics,963.47,Fulfilled
+TXN-78875,Asia Pacific,Sports,-99.99,Fulfilled
+TXN-59391,Europe,Sports,514.6,Fulfilled
+TXN-51124,Latin America,Electronics,384.07,Pending
+TXN-32699,Europe,Electronics,914.07,Fulfilled
+TXN-70249,Asia Pacific,Electronics,590.51,Fulfilled
+TXN-79878,Asia Pacific,Sports,774.07,Fulfilled
+TXN-54869,Asia Pacific,Apparel,821.22,Fulfilled
+TXN-81601,North America,Home,374.76,Fulfilled
+TXN-56437,Europe,Home,462.01,Fulfilled
+TXN-98587,Latin America,Sports,856.05,Fulfilled
+TXN-99226,Latin America,Home,395.09,Fulfilled
+TXN-94319,Latin America,Electronics,804.24,Fulfilled
+TXN-44650,North America,Apparel,943.94,Fulfilled
+TXN-89963,North America,Home,642.05,Fulfilled
+TXN-73462,Asia Pacific,Apparel,754.55,Fulfilled
+TXN-35200,Latin America,Electronics,814.84,Fulfilled
+TXN-42311,North America,Home,852.79,Fulfilled
+TXN-46569,Asia Pacific,Sports,425.3,Fulfilled
+TXN-83149,Latin America,Apparel,98.7,Fulfilled
+TXN-49124,Europe,Electronics,431.78,Fulfilled
+TXN-39473,Asia Pacific,Apparel,690.07,Fulfilled
+TXN-49008,North America,Home,477.83,Pending
+TXN-47880,North America,Home,761.51,Exception
+TXN-37168,Asia Pacific,Sports,-99.99,Fulfilled
+TXN-74094,Asia Pacific,Electronics,653.01,Fulfilled
+TXN-51555,North America,Electronics,227.1,Fulfilled
+TXN-72888,Europe,Sports,761.9,Fulfilled
+TXN-55718,Latin America,Sports,568.41,Fulfilled
+TXN-83464,Europe,Electronics,243.86,Fulfilled
+TXN-45842,Asia Pacific,Apparel,327.32,Pending
+TXN-47721,Europe,Apparel,761.18,Fulfilled
+TXN-25974,North America,Sports,508.47,Fulfilled
+TXN-85166,Asia Pacific,Apparel,255.23,Fulfilled
+TXN-98686,Latin America,Electronics,968.91,Pending
+TXN-81197,North America,Home,729.37,Fulfilled
+TXN-59767,North America,Home,959.28,Fulfilled
+TXN-61712,Latin America,Apparel,455.75,Fulfilled
+TXN-55237,Latin America,Sports,501.35,Pending
+TXN-29198,Europe,Sports,903.06,Fulfilled
+TXN-48070,Asia Pacific,Sports,548.8,Pending
+TXN-15513,Latin America,Sports,721.91,Fulfilled
+TXN-47700,Latin America,Sports,289.56,Fulfilled
+TXN-20358,Asia Pacific,Apparel,474.39,Fulfilled
+TXN-55398,Latin America,Home,-99.99,Fulfilled
+TXN-67983,Latin America,Home,-99.99,Fulfilled
+TXN-95979,Europe,Apparel,50.9,Pending
+TXN-43612,North America,Sports,87.3,Fulfilled
+TXN-72793,North America,Apparel,978.42,Fulfilled
+TXN-38047,North America,Home,280.24,Fulfilled
+TXN-36485,North America,Electronics,680.15,Fulfilled
+TXN-80592,Latin America,Apparel,847.14,Fulfilled
+TXN-45537,Asia Pacific,Sports,573.13,Fulfilled
+TXN-83664,Asia Pacific,Home,195.49,Fulfilled
+TXN-45601,Europe,Home,741.71,Fulfilled
+TXN-27992,Europe,Home,620.24,Exception
+TXN-24316,Latin America,Home,744.69,Fulfilled
+TXN-90698,Asia Pacific,Sports,781.26,Pending
+TXN-86917,Asia Pacific,Electronics,976.64,Fulfilled
+TXN-41363,North America,Home,594.89,Fulfilled
+TXN-41779,Latin America,Apparel,374.56,Fulfilled
+TXN-16653,Latin America,Electronics,666.04,Fulfilled
+TXN-97796,North America,Home,115.02,Pending
+TXN-79604,Latin America,Electronics,902.53,Fulfilled
+TXN-39579,Latin America,Apparel,163.41,Fulfilled
+TXN-93616,Europe,Home,361.45,Pending
+TXN-40518,Asia Pacific,Apparel,824.96,Fulfilled
+TXN-16880,Latin America,Sports,617.45,Fulfilled
